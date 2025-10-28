@@ -2,11 +2,21 @@
     <img src='assets/RelP_logo.jpeg', width='400'>
 </p>
 <p align="center">
-    <b><a href="https://arxiv.org/abs/2508.21258">Faithful and Efficient Circuit Discovery via Relevance Patching</a></b>
+    <b><a href="https://arxiv.org/abs/2508.21258">Faithful and Efficient Circuit Discovery in Language Models via Relevance Patching</a></b>
+</p>
+
+<p align="center">
+  <a href="https://opensource.org/licenses/Apache-2.0">
+    <img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License: Apache 2.0"/>
+  </a>
 </p>
 
 ## 🔖 Overview
 <p align="justify">Activation patching is a standard method in mechanistic interpretability for localizing the components of a model responsible for specific behaviors, but it is computationally expensive to apply at scale. Attribution patching offers a faster, gradient-based approximation, yet suffers from noise and reduced reliability in deep, highly non-linear networks. In this work, we introduce Relevance Patching (RelP), which replaces the local gradients in attribution patching with propagation coefficients derived from Layer-wise Relevance Propagation (LRP). LRP propagates the network's output backward through the layers, redistributing relevance to lower-level components according to local propagation rules that ensure properties such as relevance conservation or improved signal-to-noise ratio. Like attribution patching, RelP requires only two forward passes and one backward pass, maintaining computational efficiency while improving faithfulness. We validate RelP across a range of models and tasks, showing that it more accurately approximates activation patching than standard attribution patching, particularly when analyzing residual stream and MLP outputs in the Indirect Object Identification (IOI) task. For instance, for MLP outputs in GPT-2 Large, attribution patching achieves a Pearson correlation of 0.006, whereas RelP reaches 0.956, highlighting the improvement offered by RelP. Additionally, we compare the faithfulness of sparse feature circuits identified by RelP and Integrated Gradients (IG), showing that RelP achieves comparable faithfulness without the extra computational cost associated with IG.</p>
+
+## 📢 News
+- 2025.09.23 🎉 [RelP](https://arxiv.org/abs/2508.21258) is accepted as a Spotlight at NeurIPS 2025 Mechanistic Interpretability Workshop.
+- 2025.09.01 🚀 We have released the code for [RelP](https://arxiv.org/abs/2508.21258).
 
 ## Quick Start
 
