@@ -1,0 +1,137 @@
+{"country": "Albania", "capital": "Tirana", "status": "rejected_tokenization", "country_tokens": ["ĠAlbania"], "capital_tokens": ["ĠTir", "ana"]}
+{"country": "Algeria", "capital": "Algiers", "status": "rejected_tokenization", "country_tokens": ["ĠAlgeria"], "capital_tokens": ["ĠAlg", "iers"]}
+{"country": "Angola", "capital": "Luanda", "status": "rejected_tokenization", "country_tokens": ["ĠAngola"], "capital_tokens": ["ĠLu", "anda"]}
+{"country": "Argentina", "capital": "Buenos Aires", "status": "rejected_tokenization", "country_tokens": ["ĠArgentina"], "capital_tokens": ["ĠBuenos", "ĠAires"]}
+{"country": "Armenia", "capital": "Yerevan", "status": "rejected_tokenization", "country_tokens": ["ĠArmenia"], "capital_tokens": ["ĠY", "ere", "van"]}
+{"country": "Azerbaijan", "capital": "Baku", "status": "rejected_tokenization", "country_tokens": ["ĠAzerbaijan"], "capital_tokens": ["ĠB", "aku"]}
+{"country": "Bahamas", "capital": "Nassau", "status": "rejected_tokenization", "country_tokens": ["ĠBahamas"], "capital_tokens": ["ĠNass", "au"]}
+{"country": "Bahrain", "capital": "Manama", "status": "rejected_tokenization", "country_tokens": ["ĠBahrain"], "capital_tokens": ["ĠMan", "ama"]}
+{"country": "Bangladesh", "capital": "Dhaka", "status": "rejected_tokenization", "country_tokens": ["ĠBangladesh"], "capital_tokens": ["ĠDh", "aka"]}
+{"country": "Barbados", "capital": "Bridgetown", "status": "rejected_tokenization", "country_tokens": ["ĠBarb", "ados"], "capital_tokens": ["ĠBrid", "get", "own"]}
+{"country": "Belarus", "capital": "Minsk", "status": "rejected_tokenization", "country_tokens": ["ĠBelarus"], "capital_tokens": ["ĠM", "insk"]}
+{"country": "Belize", "capital": "Belmopan", "status": "rejected_tokenization", "country_tokens": ["ĠBelize"], "capital_tokens": ["ĠBel", "m", "op", "an"]}
+{"country": "Bhutan", "capital": "Thimphu", "status": "rejected_tokenization", "country_tokens": ["ĠBh", "utan"], "capital_tokens": ["ĠTh", "im", "ph", "u"]}
+{"country": "Bosnia and Herzegovina", "capital": "Sarajevo", "status": "rejected_tokenization", "country_tokens": ["ĠBosnia", "Ġand", "ĠHerz", "egov", "ina"], "capital_tokens": ["ĠSar", "aje", "vo"]}
+{"country": "Botswana", "capital": "Gaborone", "status": "rejected_tokenization", "country_tokens": ["ĠBot", "swana"], "capital_tokens": ["ĠG", "abor", "one"]}
+{"country": "Brazil", "capital": "Brasilia", "status": "rejected_tokenization", "country_tokens": ["ĠBrazil"], "capital_tokens": ["ĠBras", "ilia"]}
+{"country": "Burkina Faso", "capital": "Ouagadougou", "status": "rejected_tokenization", "country_tokens": ["ĠBurk", "ina", "ĠF", "aso"], "capital_tokens": ["ĠOu", "ag", "ad", "oug", "ou"]}
+{"country": "Burundi", "capital": "Gitega", "status": "rejected_tokenization", "country_tokens": ["ĠBur", "undi"], "capital_tokens": ["ĠG", "ite", "ga"]}
+{"country": "Cambodia", "capital": "Phnom Penh", "status": "rejected_tokenization", "country_tokens": ["ĠCambodia"], "capital_tokens": ["ĠPh", "nom", "ĠPen", "h"]}
+{"country": "Cameroon", "capital": "Yaounde", "status": "rejected_tokenization", "country_tokens": ["ĠCameroon"], "capital_tokens": ["ĠYa", "ound", "e"]}
+{"country": "Cape Verde", "capital": "Praia", "status": "rejected_tokenization", "country_tokens": ["ĠCape", "ĠVerde"], "capital_tokens": ["ĠPra", "ia"]}
+{"country": "Central African Republic", "capital": "Bangui", "status": "rejected_tokenization", "country_tokens": ["ĠCentral", "ĠAfrican", "ĠRepublic"], "capital_tokens": ["ĠBang", "ui"]}
+{"country": "Chad", "capital": "N'Djamena", "status": "rejected_tokenization", "country_tokens": ["ĠChad"], "capital_tokens": ["ĠN", "'D", "jam", "ena"]}
+{"country": "Colombia", "capital": "Bogota", "status": "rejected_tokenization", "country_tokens": ["ĠColombia"], "capital_tokens": ["ĠBog", "ota"]}
+{"country": "Comoros", "capital": "Moroni", "status": "rejected_tokenization", "country_tokens": ["ĠCom", "or", "os"], "capital_tokens": ["ĠMor", "oni"]}
+{"country": "Costa Rica", "capital": "San Jose", "status": "rejected_tokenization", "country_tokens": ["ĠCosta", "ĠRica"], "capital_tokens": ["ĠSan", "ĠJose"]}
+{"country": "Croatia", "capital": "Zagreb", "status": "rejected_tokenization", "country_tokens": ["ĠCroatia"], "capital_tokens": ["ĠZag", "reb"]}
+{"country": "Cyprus", "capital": "Nicosia", "status": "rejected_tokenization", "country_tokens": ["ĠCyprus"], "capital_tokens": ["ĠN", "icos", "ia"]}
+{"country": "Czech Republic", "capital": "Prague", "status": "rejected_tokenization", "country_tokens": ["ĠCzech", "ĠRepublic"], "capital_tokens": ["ĠPrague"]}
+{"country": "Djibouti", "capital": "Djibouti", "status": "rejected_tokenization", "country_tokens": ["ĠDj", "ib", "out", "i"], "capital_tokens": ["ĠDj", "ib", "out", "i"]}
+{"country": "Dominica", "capital": "Roseau", "status": "rejected_tokenization", "country_tokens": ["ĠDomin", "ica"], "capital_tokens": ["ĠRose", "au"]}
+{"country": "Dominican Republic", "capital": "Santo Domingo", "status": "rejected_tokenization", "country_tokens": ["ĠDominican", "ĠRepublic"], "capital_tokens": ["ĠSanto", "ĠDoming", "o"]}
+{"country": "Ecuador", "capital": "Quito", "status": "rejected_tokenization", "country_tokens": ["ĠEcuador"], "capital_tokens": ["ĠQ", "uito"]}
+{"country": "El Salvador", "capital": "San Salvador", "status": "rejected_tokenization", "country_tokens": ["ĠEl", "ĠSalvador"], "capital_tokens": ["ĠSan", "ĠSalvador"]}
+{"country": "Eritrea", "capital": "Asmara", "status": "rejected_tokenization", "country_tokens": ["ĠE", "rit", "rea"], "capital_tokens": ["ĠAs", "m", "ara"]}
+{"country": "Estonia", "capital": "Tallinn", "status": "rejected_tokenization", "country_tokens": ["ĠEstonia"], "capital_tokens": ["ĠTall", "inn"]}
+{"country": "Ethiopia", "capital": "Addis Ababa", "status": "rejected_tokenization", "country_tokens": ["ĠEthiopia"], "capital_tokens": ["ĠAdd", "is", "ĠAb", "aba"]}
+{"country": "Fiji", "capital": "Suva", "status": "rejected_tokenization", "country_tokens": ["ĠFiji"], "capital_tokens": ["ĠSu", "va"]}
+{"country": "Gabon", "capital": "Libreville", "status": "rejected_tokenization", "country_tokens": ["ĠGab", "on"], "capital_tokens": ["ĠLib", "rev", "ille"]}
+{"country": "Gambia", "capital": "Banjul", "status": "rejected_tokenization", "country_tokens": ["ĠG", "ambia"], "capital_tokens": ["ĠBan", "j", "ul"]}
+{"country": "Georgia", "capital": "Tbilisi", "status": "rejected_tokenization", "country_tokens": ["ĠGeorgia"], "capital_tokens": ["ĠT", "bil", "isi"]}
+{"country": "Ghana", "capital": "Accra", "status": "rejected_tokenization", "country_tokens": ["ĠGhana"], "capital_tokens": ["ĠAcc", "ra"]}
+{"country": "Grenada", "capital": "Saint George's", "status": "rejected_tokenization", "country_tokens": ["ĠGren", "ada"], "capital_tokens": ["ĠSaint", "ĠGeorge", "'s"]}
+{"country": "Guatemala", "capital": "Guatemala City", "status": "rejected_tokenization", "country_tokens": ["ĠGuatemala"], "capital_tokens": ["ĠGuatemala", "ĠCity"]}
+{"country": "Guinea", "capital": "Conakry", "status": "rejected_tokenization", "country_tokens": ["ĠGuinea"], "capital_tokens": ["ĠCon", "ak", "ry"]}
+{"country": "Guinea-Bissau", "capital": "Bissau", "status": "rejected_tokenization", "country_tokens": ["ĠGuinea", "-B", "iss", "au"], "capital_tokens": ["ĠB", "iss", "au"]}
+{"country": "Guyana", "capital": "Georgetown", "status": "rejected_tokenization", "country_tokens": ["ĠGuy", "ana"], "capital_tokens": ["ĠGeorgetown"]}
+{"country": "Haiti", "capital": "Port-au-Prince", "status": "rejected_tokenization", "country_tokens": ["ĠHaiti"], "capital_tokens": ["ĠPort", "-au", "-", "Prince"]}
+{"country": "Honduras", "capital": "Tegucigalpa", "status": "rejected_tokenization", "country_tokens": ["ĠHonduras"], "capital_tokens": ["ĠT", "eg", "uc", "ig", "al", "pa"]}
+{"country": "Iceland", "capital": "Reykjavik", "status": "rejected_tokenization", "country_tokens": ["ĠIceland"], "capital_tokens": ["ĠRey", "k", "jav", "ik"]}
+{"country": "India", "capital": "New Delhi", "status": "rejected_tokenization", "country_tokens": ["ĠIndia"], "capital_tokens": ["ĠNew", "ĠDelhi"]}
+{"country": "Ivory Coast", "capital": "Yamoussoukro", "status": "rejected_tokenization", "country_tokens": ["ĠIvory", "ĠCoast"], "capital_tokens": ["ĠYam", "ou", "ss", "ou", "k", "ro"]}
+{"country": "Jordan", "capital": "Amman", "status": "rejected_tokenization", "country_tokens": ["ĠJordan"], "capital_tokens": ["ĠAm", "man"]}
+{"country": "Kazakhstan", "capital": "Astana", "status": "rejected_tokenization", "country_tokens": ["ĠKazakhstan"], "capital_tokens": ["ĠAst", "ana"]}
+{"country": "Kiribati", "capital": "Tarawa", "status": "rejected_tokenization", "country_tokens": ["ĠKir", "ib", "ati"], "capital_tokens": ["ĠTar", "awa"]}
+{"country": "Kuwait", "capital": "Kuwait City", "status": "rejected_tokenization", "country_tokens": ["ĠKuwait"], "capital_tokens": ["ĠKuwait", "ĠCity"]}
+{"country": "Kyrgyzstan", "capital": "Bishkek", "status": "rejected_tokenization", "country_tokens": ["ĠKy", "rgyz", "stan"], "capital_tokens": ["ĠB", "ish", "kek"]}
+{"country": "Laos", "capital": "Vientiane", "status": "rejected_tokenization", "country_tokens": ["ĠLaos"], "capital_tokens": ["ĠV", "ient", "iane"]}
+{"country": "Latvia", "capital": "Riga", "status": "rejected_tokenization", "country_tokens": ["ĠLatvia"], "capital_tokens": ["ĠR", "iga"]}
+{"country": "Lesotho", "capital": "Maseru", "status": "rejected_tokenization", "country_tokens": ["ĠLes", "oth", "o"], "capital_tokens": ["ĠM", "aser", "u"]}
+{"country": "Liberia", "capital": "Monrovia", "status": "rejected_tokenization", "country_tokens": ["ĠLiberia"], "capital_tokens": ["ĠMon", "ro", "via"]}
+{"country": "Libya", "capital": "Tripoli", "status": "rejected_tokenization", "country_tokens": ["ĠLibya"], "capital_tokens": ["ĠTrip", "oli"]}
+{"country": "Liechtenstein", "capital": "Vaduz", "status": "rejected_tokenization", "country_tokens": ["ĠLie", "chten", "stein"], "capital_tokens": ["ĠVad", "uz"]}
+{"country": "Lithuania", "capital": "Vilnius", "status": "rejected_tokenization", "country_tokens": ["ĠLithuania"], "capital_tokens": ["ĠVil", "ni", "us"]}
+{"country": "Madagascar", "capital": "Antananarivo", "status": "rejected_tokenization", "country_tokens": ["ĠMadagascar"], "capital_tokens": ["ĠAnt", "anan", "ar", "ivo"]}
+{"country": "Malawi", "capital": "Lilongwe", "status": "rejected_tokenization", "country_tokens": ["ĠMal", "awi"], "capital_tokens": ["ĠLil", "ong", "we"]}
+{"country": "Malaysia", "capital": "Kuala Lumpur", "status": "rejected_tokenization", "country_tokens": ["ĠMalaysia"], "capital_tokens": ["ĠKuala", "ĠLumpur"]}
+{"country": "Maldives", "capital": "Male", "status": "rejected_tokenization", "country_tokens": ["ĠMal", "dives"], "capital_tokens": ["ĠMale"]}
+{"country": "Mali", "capital": "Bamako", "status": "rejected_tokenization", "country_tokens": ["ĠMali"], "capital_tokens": ["ĠBam", "ako"]}
+{"country": "Malta", "capital": "Valletta", "status": "rejected_tokenization", "country_tokens": ["ĠMalta"], "capital_tokens": ["ĠVal", "let", "ta"]}
+{"country": "Marshall Islands", "capital": "Majuro", "status": "rejected_tokenization", "country_tokens": ["ĠMarshall", "ĠIslands"], "capital_tokens": ["ĠMaj", "uro"]}
+{"country": "Mauritania", "capital": "Nouakchott", "status": "rejected_tokenization", "country_tokens": ["ĠMaurit", "ania"], "capital_tokens": ["ĠNou", "ak", "ch", "ott"]}
+{"country": "Mauritius", "capital": "Port Louis", "status": "rejected_tokenization", "country_tokens": ["ĠMaurit", "ius"], "capital_tokens": ["ĠPort", "ĠLouis"]}
+{"country": "Mexico", "capital": "Mexico City", "status": "rejected_tokenization", "country_tokens": ["ĠMexico"], "capital_tokens": ["ĠMexico", "ĠCity"]}
+{"country": "Micronesia", "capital": "Palikir", "status": "rejected_tokenization", "country_tokens": ["ĠMic", "rones", "ia"], "capital_tokens": ["ĠPal", "ik", "ir"]}
+{"country": "Moldova", "capital": "Chisinau", "status": "rejected_tokenization", "country_tokens": ["ĠMold", "ova"], "capital_tokens": ["ĠCh", "is", "ina", "u"]}
+{"country": "Mongolia", "capital": "Ulaanbaatar", "status": "rejected_tokenization", "country_tokens": ["ĠMongolia"], "capital_tokens": ["ĠU", "la", "an", "ba", "atar"]}
+{"country": "Montenegro", "capital": "Podgorica", "status": "rejected_tokenization", "country_tokens": ["ĠMont", "enegro"], "capital_tokens": ["ĠPod", "gor", "ica"]}
+{"country": "Morocco", "capital": "Rabat", "status": "rejected_tokenization", "country_tokens": ["ĠMorocco"], "capital_tokens": ["ĠRab", "at"]}
+{"country": "Mozambique", "capital": "Maputo", "status": "rejected_tokenization", "country_tokens": ["ĠMoz", "ambique"], "capital_tokens": ["ĠMap", "uto"]}
+{"country": "Myanmar", "capital": "Naypyidaw", "status": "rejected_tokenization", "country_tokens": ["ĠMyanmar"], "capital_tokens": ["ĠNay", "py", "id", "aw"]}
+{"country": "Namibia", "capital": "Windhoek", "status": "rejected_tokenization", "country_tokens": ["ĠNam", "ibia"], "capital_tokens": ["ĠWind", "ho", "ek"]}
+{"country": "Nepal", "capital": "Kathmandu", "status": "rejected_tokenization", "country_tokens": ["ĠNepal"], "capital_tokens": ["ĠKath", "mand", "u"]}
+{"country": "New Zealand", "capital": "Wellington", "status": "rejected_tokenization", "country_tokens": ["ĠNew", "ĠZealand"], "capital_tokens": ["ĠWellington"]}
+{"country": "Nicaragua", "capital": "Managua", "status": "rejected_tokenization", "country_tokens": ["ĠNicaragua"], "capital_tokens": ["ĠMan", "agua"]}
+{"country": "Niger", "capital": "Niamey", "status": "rejected_tokenization", "country_tokens": ["ĠNiger"], "capital_tokens": ["ĠNi", "ame", "y"]}
+{"country": "Nigeria", "capital": "Abuja", "status": "rejected_tokenization", "country_tokens": ["ĠNigeria"], "capital_tokens": ["ĠAbu", "ja"]}
+{"country": "North Korea", "capital": "Pyongyang", "status": "rejected_tokenization", "country_tokens": ["ĠNorth", "ĠKorea"], "capital_tokens": ["ĠPyongyang"]}
+{"country": "North Macedonia", "capital": "Skopje", "status": "rejected_tokenization", "country_tokens": ["ĠNorth", "ĠMacedonia"], "capital_tokens": ["ĠSk", "op", "je"]}
+{"country": "Oman", "capital": "Muscat", "status": "rejected_tokenization", "country_tokens": ["ĠOman"], "capital_tokens": ["ĠMus", "cat"]}
+{"country": "Palau", "capital": "Ngerulmud", "status": "rejected_tokenization", "country_tokens": ["ĠPal", "au"], "capital_tokens": ["ĠN", "ger", "ul", "m", "ud"]}
+{"country": "Panama", "capital": "Panama City", "status": "rejected_tokenization", "country_tokens": ["ĠPanama"], "capital_tokens": ["ĠPanama", "ĠCity"]}
+{"country": "Papua New Guinea", "capital": "Port Moresby", "status": "rejected_tokenization", "country_tokens": ["ĠPapua", "ĠNew", "ĠGuinea"], "capital_tokens": ["ĠPort", "ĠM", "ores", "by"]}
+{"country": "Paraguay", "capital": "Asuncion", "status": "rejected_tokenization", "country_tokens": ["ĠPar", "aguay"], "capital_tokens": ["ĠAs", "unc", "ion"]}
+{"country": "Qatar", "capital": "Doha", "status": "rejected_tokenization", "country_tokens": ["ĠQatar"], "capital_tokens": ["ĠD", "oha"]}
+{"country": "Republic of the Congo", "capital": "Brazzaville", "status": "rejected_tokenization", "country_tokens": ["ĠRepublic", "Ġof", "Ġthe", "ĠCongo"], "capital_tokens": ["ĠBraz", "z", "av", "ille"]}
+{"country": "Romania", "capital": "Bucharest", "status": "rejected_tokenization", "country_tokens": ["ĠRomania"], "capital_tokens": ["ĠBuch", "arest"]}
+{"country": "Rwanda", "capital": "Kigali", "status": "rejected_tokenization", "country_tokens": ["ĠRwanda"], "capital_tokens": ["ĠK", "ig", "ali"]}
+{"country": "Saint Kitts and Nevis", "capital": "Basseterre", "status": "rejected_tokenization", "country_tokens": ["ĠSaint", "ĠKitt", "s", "Ġand", "ĠNe", "vis"], "capital_tokens": ["ĠBass", "eter", "re"]}
+{"country": "Saint Lucia", "capital": "Castries", "status": "rejected_tokenization", "country_tokens": ["ĠSaint", "ĠLucia"], "capital_tokens": ["ĠCast", "ries"]}
+{"country": "Saint Vincent and the Grenadines", "capital": "Kingstown", "status": "rejected_tokenization", "country_tokens": ["ĠSaint", "ĠVincent", "Ġand", "Ġthe", "ĠGren", "ad", "ines"], "capital_tokens": ["ĠKing", "stown"]}
+{"country": "Samoa", "capital": "Apia", "status": "rejected_tokenization", "country_tokens": ["ĠSamoa"], "capital_tokens": ["ĠAp", "ia"]}
+{"country": "San Marino", "capital": "San Marino", "status": "rejected_tokenization", "country_tokens": ["ĠSan", "ĠMarino"], "capital_tokens": ["ĠSan", "ĠMarino"]}
+{"country": "Saudi Arabia", "capital": "Riyadh", "status": "rejected_tokenization", "country_tokens": ["ĠSaudi", "ĠArabia"], "capital_tokens": ["ĠRiyadh"]}
+{"country": "Senegal", "capital": "Dakar", "status": "rejected_tokenization", "country_tokens": ["ĠSen", "egal"], "capital_tokens": ["ĠDak", "ar"]}
+{"country": "Serbia", "capital": "Belgrade", "status": "rejected_tokenization", "country_tokens": ["ĠSerbia"], "capital_tokens": ["ĠBel", "grade"]}
+{"country": "Seychelles", "capital": "Victoria", "status": "rejected_tokenization", "country_tokens": ["ĠSey", "ch", "elles"], "capital_tokens": ["ĠVictoria"]}
+{"country": "Sierra Leone", "capital": "Freetown", "status": "rejected_tokenization", "country_tokens": ["ĠSierra", "ĠLeone"], "capital_tokens": ["ĠF", "reet", "own"]}
+{"country": "Slovakia", "capital": "Bratislava", "status": "rejected_tokenization", "country_tokens": ["ĠSlovakia"], "capital_tokens": ["ĠBr", "atis", "l", "ava"]}
+{"country": "Slovenia", "capital": "Ljubljana", "status": "rejected_tokenization", "country_tokens": ["ĠSlovenia"], "capital_tokens": ["ĠL", "j", "ub", "lj", "ana"]}
+{"country": "Solomon Islands", "capital": "Honiara", "status": "rejected_tokenization", "country_tokens": ["ĠSolomon", "ĠIslands"], "capital_tokens": ["ĠHon", "i", "ara"]}
+{"country": "Somalia", "capital": "Mogadishu", "status": "rejected_tokenization", "country_tokens": ["ĠSomalia"], "capital_tokens": ["ĠMog", "ad", "ish", "u"]}
+{"country": "South Korea", "capital": "Seoul", "status": "rejected_tokenization", "country_tokens": ["ĠSouth", "ĠKorea"], "capital_tokens": ["ĠSeoul"]}
+{"country": "South Sudan", "capital": "Juba", "status": "rejected_tokenization", "country_tokens": ["ĠSouth", "ĠSudan"], "capital_tokens": ["ĠJ", "uba"]}
+{"country": "Suriname", "capital": "Paramaribo", "status": "rejected_tokenization", "country_tokens": ["ĠSur", "iname"], "capital_tokens": ["ĠParam", "ar", "ibo"]}
+{"country": "Tajikistan", "capital": "Dushanbe", "status": "rejected_tokenization", "country_tokens": ["ĠTaj", "ik", "istan"], "capital_tokens": ["ĠD", "ush", "an", "be"]}
+{"country": "Tanzania", "capital": "Dodoma", "status": "rejected_tokenization", "country_tokens": ["ĠTanzania"], "capital_tokens": ["ĠDod", "oma"]}
+{"country": "Timor-Leste", "capital": "Dili", "status": "rejected_tokenization", "country_tokens": ["ĠTim", "or", "-L", "este"], "capital_tokens": ["ĠD", "ili"]}
+{"country": "Togo", "capital": "Lome", "status": "rejected_tokenization", "country_tokens": ["ĠT", "ogo"], "capital_tokens": ["ĠL", "ome"]}
+{"country": "Tonga", "capital": "Nuku'alofa", "status": "rejected_tokenization", "country_tokens": ["ĠTong", "a"], "capital_tokens": ["ĠN", "uku", "'al", "of", "a"]}
+{"country": "Trinidad and Tobago", "capital": "Port of Spain", "status": "rejected_tokenization", "country_tokens": ["ĠTrinidad", "Ġand", "ĠTob", "ago"], "capital_tokens": ["ĠPort", "Ġof", "ĠSpain"]}
+{"country": "Turkmenistan", "capital": "Ashgabat", "status": "rejected_tokenization", "country_tokens": ["ĠTurk", "men", "istan"], "capital_tokens": ["ĠAsh", "g", "ab", "at"]}
+{"country": "Tuvalu", "capital": "Funafuti", "status": "rejected_tokenization", "country_tokens": ["ĠTu", "valu"], "capital_tokens": ["ĠFun", "af", "uti"]}
+{"country": "Uganda", "capital": "Kampala", "status": "rejected_tokenization", "country_tokens": ["ĠUganda"], "capital_tokens": ["ĠKamp", "ala"]}
+{"country": "Ukraine", "capital": "Kyiv", "status": "rejected_tokenization", "country_tokens": ["ĠUkraine"], "capital_tokens": ["ĠKy", "iv"]}
+{"country": "United Arab Emirates", "capital": "Abu Dhabi", "status": "rejected_tokenization", "country_tokens": ["ĠUnited", "ĠArab", "ĠEmirates"], "capital_tokens": ["ĠAbu", "ĠDhabi"]}
+{"country": "United Kingdom", "capital": "London", "status": "rejected_tokenization", "country_tokens": ["ĠUnited", "ĠKingdom"], "capital_tokens": ["ĠLondon"]}
+{"country": "United States", "capital": "Washington", "status": "rejected_tokenization", "country_tokens": ["ĠUnited", "ĠStates"], "capital_tokens": ["ĠWashington"]}
+{"country": "Uruguay", "capital": "Montevideo", "status": "rejected_tokenization", "country_tokens": ["ĠUruguay"], "capital_tokens": ["ĠMont", "ev", "ideo"]}
+{"country": "Uzbekistan", "capital": "Tashkent", "status": "rejected_tokenization", "country_tokens": ["ĠUzbek", "istan"], "capital_tokens": ["ĠT", "ash", "k", "ent"]}
+{"country": "Vanuatu", "capital": "Port Vila", "status": "rejected_tokenization", "country_tokens": ["ĠVan", "u", "atu"], "capital_tokens": ["ĠPort", "ĠV", "ila"]}
+{"country": "Vatican City", "capital": "Vatican City", "status": "rejected_tokenization", "country_tokens": ["ĠVatican", "ĠCity"], "capital_tokens": ["ĠVatican", "ĠCity"]}
+{"country": "Venezuela", "capital": "Caracas", "status": "rejected_tokenization", "country_tokens": ["ĠVenezuela"], "capital_tokens": ["ĠCar", "acas"]}
+{"country": "Vietnam", "capital": "Hanoi", "status": "rejected_tokenization", "country_tokens": ["ĠVietnam"], "capital_tokens": ["ĠH", "anoi"]}
+{"country": "Yemen", "capital": "Sanaa", "status": "rejected_tokenization", "country_tokens": ["ĠYemen"], "capital_tokens": ["ĠS", "ana", "a"]}
+{"country": "Zambia", "capital": "Lusaka", "status": "rejected_tokenization", "country_tokens": ["ĠZambia"], "capital_tokens": ["ĠL", "us", "aka"]}
+{"country": "Zimbabwe", "capital": "Harare", "status": "rejected_tokenization", "country_tokens": ["ĠZimbabwe"], "capital_tokens": ["ĠHar", "are"]}

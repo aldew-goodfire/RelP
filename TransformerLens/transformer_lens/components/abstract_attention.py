@@ -11,6 +11,7 @@ from jaxtyping import Float, Int
 from transformers.utils import is_bitsandbytes_available
 
 from transformer_lens.FactoredMatrix import FactoredMatrix
+from transformer_lens.components.rms_norm import RMSNorm
 from transformer_lens.hook_points import HookedRootModule, HookPoint
 from transformer_lens.HookedTransformerConfig import HookedTransformerConfig
 from transformer_lens.past_key_value_caching import HookedTransformerKeyValueCacheEntry
@@ -75,6 +76,13 @@ class AbstractAttention(ABC, nn.Module):
         self.b_K: nn.Parameter = abstract_attribute()
         self.b_V: nn.Parameter = abstract_attribute()
         self.b_O = nn.Parameter(torch.zeros(self.cfg.d_model, dtype=self.cfg.dtype))
+
+        if self.cfg.use_qk_norm:
+            self.q_norm: Optional[RMSNorm] = RMSNorm(self.cfg, length=self.cfg.d_head)
+            self.k_norm: Optional[RMSNorm] = RMSNorm(self.cfg, length=self.cfg.d_head)
+        else:
+            self.q_norm = None
+            self.k_norm = None
 
         self.attn_type = attn_type
         # Create a max_ctx x max_ctx mask, with True iff that query position
@@ -194,6 +202,12 @@ class AbstractAttention(ABC, nn.Module):
         """
 
         q, k, v = self.calculate_qkv_matrices(query_input, key_input, value_input)
+
+        if self.cfg.use_qk_norm:
+            assert self.q_norm is not None
+            assert self.k_norm is not None
+            q = self._apply_qk_norm(q, self.q_norm)
+            k = self._apply_qk_norm(k, self.k_norm)
 
         if past_kv_cache_entry is not None:
             # Appends the new keys and values to the cached values, and automatically updates the cache
@@ -320,6 +334,16 @@ class AbstractAttention(ABC, nn.Module):
                 + self.b_O
             )  # [batch, pos, d_model]
         return out
+
+    def _apply_qk_norm(
+        self,
+        x: Float[torch.Tensor, "batch pos head_index d_head"],
+        norm_module: RMSNorm,
+    ) -> Float[torch.Tensor, "batch pos head_index d_head"]:
+        """Apply a shared per-head RMSNorm to projected queries or keys."""
+        original_shape = x.shape
+        x = norm_module(x.reshape(-1, original_shape[-1]))
+        return x.reshape(original_shape)
 
     def calculate_qkv_matrices(
         self,

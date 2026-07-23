@@ -1,0 +1,1092 @@
+{
+  "0": {
+    "all": [
+      {
+        "kind": "head",
+        "layer": 31,
+        "head": 3,
+        "component": "blocks.31.attn.hook_result",
+        "train_mean_abs_relp": 0.28447288274765015
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.21037498116493225
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 10,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.10930926352739334
+      },
+      {
+        "kind": "head",
+        "layer": 10,
+        "head": 21,
+        "component": "blocks.10.attn.hook_result",
+        "train_mean_abs_relp": 0.08042548596858978
+      },
+      {
+        "kind": "head",
+        "layer": 29,
+        "head": 24,
+        "component": "blocks.29.attn.hook_result",
+        "train_mean_abs_relp": 0.07478033006191254
+      },
+      {
+        "kind": "mlp",
+        "layer": 29,
+        "head": null,
+        "component": "blocks.29.hook_mlp_out",
+        "train_mean_abs_relp": 0.23053720593452454
+      },
+      {
+        "kind": "mlp",
+        "layer": 0,
+        "head": null,
+        "component": "blocks.0.hook_mlp_out",
+        "train_mean_abs_relp": 0.17458859086036682
+      },
+      {
+        "kind": "mlp",
+        "layer": 31,
+        "head": null,
+        "component": "blocks.31.hook_mlp_out",
+        "train_mean_abs_relp": 0.13280682265758514
+      },
+      {
+        "kind": "mlp",
+        "layer": 30,
+        "head": null,
+        "component": "blocks.30.hook_mlp_out",
+        "train_mean_abs_relp": 0.12286073714494705
+      },
+      {
+        "kind": "mlp",
+        "layer": 28,
+        "head": null,
+        "component": "blocks.28.hook_mlp_out",
+        "train_mean_abs_relp": 0.10101769119501114
+      }
+    ],
+    "subject": [
+      {
+        "kind": "head",
+        "layer": 10,
+        "head": 21,
+        "component": "blocks.10.attn.hook_result",
+        "train_mean_abs_relp": 0.0779251903295517
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 10,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.07322734594345093
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 9,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.04653438925743103
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 24,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.03448283299803734
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.02659689635038376
+      },
+      {
+        "kind": "mlp",
+        "layer": 0,
+        "head": null,
+        "component": "blocks.0.hook_mlp_out",
+        "train_mean_abs_relp": 0.17476074397563934
+      },
+      {
+        "kind": "mlp",
+        "layer": 23,
+        "head": null,
+        "component": "blocks.23.hook_mlp_out",
+        "train_mean_abs_relp": 0.09535982459783554
+      },
+      {
+        "kind": "mlp",
+        "layer": 8,
+        "head": null,
+        "component": "blocks.8.hook_mlp_out",
+        "train_mean_abs_relp": 0.09364373981952667
+      },
+      {
+        "kind": "mlp",
+        "layer": 22,
+        "head": null,
+        "component": "blocks.22.hook_mlp_out",
+        "train_mean_abs_relp": 0.07142703980207443
+      },
+      {
+        "kind": "mlp",
+        "layer": 10,
+        "head": null,
+        "component": "blocks.10.hook_mlp_out",
+        "train_mean_abs_relp": 0.06572438776493073
+      }
+    ],
+    "output": [
+      {
+        "kind": "head",
+        "layer": 31,
+        "head": 3,
+        "component": "blocks.31.attn.hook_result",
+        "train_mean_abs_relp": 0.28339409828186035
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.1837776005268097
+      },
+      {
+        "kind": "head",
+        "layer": 35,
+        "head": 25,
+        "component": "blocks.35.attn.hook_result",
+        "train_mean_abs_relp": 0.07361367344856262
+      },
+      {
+        "kind": "head",
+        "layer": 29,
+        "head": 24,
+        "component": "blocks.29.attn.hook_result",
+        "train_mean_abs_relp": 0.07352767884731293
+      },
+      {
+        "kind": "head",
+        "layer": 26,
+        "head": 20,
+        "component": "blocks.26.attn.hook_result",
+        "train_mean_abs_relp": 0.06336497515439987
+      },
+      {
+        "kind": "mlp",
+        "layer": 29,
+        "head": null,
+        "component": "blocks.29.hook_mlp_out",
+        "train_mean_abs_relp": 0.20542104542255402
+      },
+      {
+        "kind": "mlp",
+        "layer": 31,
+        "head": null,
+        "component": "blocks.31.hook_mlp_out",
+        "train_mean_abs_relp": 0.1320129781961441
+      },
+      {
+        "kind": "mlp",
+        "layer": 30,
+        "head": null,
+        "component": "blocks.30.hook_mlp_out",
+        "train_mean_abs_relp": 0.10770861059427261
+      },
+      {
+        "kind": "mlp",
+        "layer": 28,
+        "head": null,
+        "component": "blocks.28.hook_mlp_out",
+        "train_mean_abs_relp": 0.08282100409269333
+      },
+      {
+        "kind": "mlp",
+        "layer": 35,
+        "head": null,
+        "component": "blocks.35.hook_mlp_out",
+        "train_mean_abs_relp": 0.0716027319431305
+      }
+    ]
+  },
+  "1": {
+    "all": [
+      {
+        "kind": "head",
+        "layer": 31,
+        "head": 3,
+        "component": "blocks.31.attn.hook_result",
+        "train_mean_abs_relp": 0.2805802822113037
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.2055683434009552
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 10,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.11280498653650284
+      },
+      {
+        "kind": "head",
+        "layer": 10,
+        "head": 21,
+        "component": "blocks.10.attn.hook_result",
+        "train_mean_abs_relp": 0.08324972540140152
+      },
+      {
+        "kind": "head",
+        "layer": 29,
+        "head": 24,
+        "component": "blocks.29.attn.hook_result",
+        "train_mean_abs_relp": 0.07618731260299683
+      },
+      {
+        "kind": "mlp",
+        "layer": 29,
+        "head": null,
+        "component": "blocks.29.hook_mlp_out",
+        "train_mean_abs_relp": 0.24030637741088867
+      },
+      {
+        "kind": "mlp",
+        "layer": 0,
+        "head": null,
+        "component": "blocks.0.hook_mlp_out",
+        "train_mean_abs_relp": 0.17907969653606415
+      },
+      {
+        "kind": "mlp",
+        "layer": 31,
+        "head": null,
+        "component": "blocks.31.hook_mlp_out",
+        "train_mean_abs_relp": 0.13223887979984283
+      },
+      {
+        "kind": "mlp",
+        "layer": 30,
+        "head": null,
+        "component": "blocks.30.hook_mlp_out",
+        "train_mean_abs_relp": 0.11228162795305252
+      },
+      {
+        "kind": "mlp",
+        "layer": 8,
+        "head": null,
+        "component": "blocks.8.hook_mlp_out",
+        "train_mean_abs_relp": 0.10845065861940384
+      }
+    ],
+    "subject": [
+      {
+        "kind": "head",
+        "layer": 10,
+        "head": 21,
+        "component": "blocks.10.attn.hook_result",
+        "train_mean_abs_relp": 0.08060299605131149
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 10,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.07712807506322861
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 9,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.04839235916733742
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 24,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.035680145025253296
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.027311112731695175
+      },
+      {
+        "kind": "mlp",
+        "layer": 0,
+        "head": null,
+        "component": "blocks.0.hook_mlp_out",
+        "train_mean_abs_relp": 0.17927400767803192
+      },
+      {
+        "kind": "mlp",
+        "layer": 8,
+        "head": null,
+        "component": "blocks.8.hook_mlp_out",
+        "train_mean_abs_relp": 0.10748942196369171
+      },
+      {
+        "kind": "mlp",
+        "layer": 23,
+        "head": null,
+        "component": "blocks.23.hook_mlp_out",
+        "train_mean_abs_relp": 0.09692110121250153
+      },
+      {
+        "kind": "mlp",
+        "layer": 22,
+        "head": null,
+        "component": "blocks.22.hook_mlp_out",
+        "train_mean_abs_relp": 0.07139427214860916
+      },
+      {
+        "kind": "mlp",
+        "layer": 10,
+        "head": null,
+        "component": "blocks.10.hook_mlp_out",
+        "train_mean_abs_relp": 0.0663030743598938
+      }
+    ],
+    "output": [
+      {
+        "kind": "head",
+        "layer": 31,
+        "head": 3,
+        "component": "blocks.31.attn.hook_result",
+        "train_mean_abs_relp": 0.2795014977455139
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.17825676500797272
+      },
+      {
+        "kind": "head",
+        "layer": 29,
+        "head": 24,
+        "component": "blocks.29.attn.hook_result",
+        "train_mean_abs_relp": 0.07483969628810883
+      },
+      {
+        "kind": "head",
+        "layer": 35,
+        "head": 25,
+        "component": "blocks.35.attn.hook_result",
+        "train_mean_abs_relp": 0.06914447247982025
+      },
+      {
+        "kind": "head",
+        "layer": 26,
+        "head": 20,
+        "component": "blocks.26.attn.hook_result",
+        "train_mean_abs_relp": 0.06118673458695412
+      },
+      {
+        "kind": "mlp",
+        "layer": 29,
+        "head": null,
+        "component": "blocks.29.hook_mlp_out",
+        "train_mean_abs_relp": 0.21304024755954742
+      },
+      {
+        "kind": "mlp",
+        "layer": 31,
+        "head": null,
+        "component": "blocks.31.hook_mlp_out",
+        "train_mean_abs_relp": 0.13153420388698578
+      },
+      {
+        "kind": "mlp",
+        "layer": 30,
+        "head": null,
+        "component": "blocks.30.hook_mlp_out",
+        "train_mean_abs_relp": 0.09673774242401123
+      },
+      {
+        "kind": "mlp",
+        "layer": 28,
+        "head": null,
+        "component": "blocks.28.hook_mlp_out",
+        "train_mean_abs_relp": 0.07955998182296753
+      },
+      {
+        "kind": "mlp",
+        "layer": 35,
+        "head": null,
+        "component": "blocks.35.hook_mlp_out",
+        "train_mean_abs_relp": 0.07572967559099197
+      }
+    ]
+  },
+  "2": {
+    "all": [
+      {
+        "kind": "head",
+        "layer": 31,
+        "head": 3,
+        "component": "blocks.31.attn.hook_result",
+        "train_mean_abs_relp": 0.2746204733848572
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.1954944133758545
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 10,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.10726054012775421
+      },
+      {
+        "kind": "head",
+        "layer": 29,
+        "head": 24,
+        "component": "blocks.29.attn.hook_result",
+        "train_mean_abs_relp": 0.07524818181991577
+      },
+      {
+        "kind": "head",
+        "layer": 10,
+        "head": 21,
+        "component": "blocks.10.attn.hook_result",
+        "train_mean_abs_relp": 0.07359589636325836
+      },
+      {
+        "kind": "mlp",
+        "layer": 29,
+        "head": null,
+        "component": "blocks.29.hook_mlp_out",
+        "train_mean_abs_relp": 0.23220038414001465
+      },
+      {
+        "kind": "mlp",
+        "layer": 0,
+        "head": null,
+        "component": "blocks.0.hook_mlp_out",
+        "train_mean_abs_relp": 0.17091204226016998
+      },
+      {
+        "kind": "mlp",
+        "layer": 31,
+        "head": null,
+        "component": "blocks.31.hook_mlp_out",
+        "train_mean_abs_relp": 0.1354999840259552
+      },
+      {
+        "kind": "mlp",
+        "layer": 30,
+        "head": null,
+        "component": "blocks.30.hook_mlp_out",
+        "train_mean_abs_relp": 0.10754120349884033
+      },
+      {
+        "kind": "mlp",
+        "layer": 8,
+        "head": null,
+        "component": "blocks.8.hook_mlp_out",
+        "train_mean_abs_relp": 0.09638857841491699
+      }
+    ],
+    "subject": [
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 10,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.07277971506118774
+      },
+      {
+        "kind": "head",
+        "layer": 10,
+        "head": 21,
+        "component": "blocks.10.attn.hook_result",
+        "train_mean_abs_relp": 0.07108745723962784
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 9,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.04588301107287407
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 24,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.03307897597551346
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.026010043919086456
+      },
+      {
+        "kind": "mlp",
+        "layer": 0,
+        "head": null,
+        "component": "blocks.0.hook_mlp_out",
+        "train_mean_abs_relp": 0.17108897864818573
+      },
+      {
+        "kind": "mlp",
+        "layer": 8,
+        "head": null,
+        "component": "blocks.8.hook_mlp_out",
+        "train_mean_abs_relp": 0.09513022005558014
+      },
+      {
+        "kind": "mlp",
+        "layer": 23,
+        "head": null,
+        "component": "blocks.23.hook_mlp_out",
+        "train_mean_abs_relp": 0.09269361943006516
+      },
+      {
+        "kind": "mlp",
+        "layer": 22,
+        "head": null,
+        "component": "blocks.22.hook_mlp_out",
+        "train_mean_abs_relp": 0.0629579946398735
+      },
+      {
+        "kind": "mlp",
+        "layer": 10,
+        "head": null,
+        "component": "blocks.10.hook_mlp_out",
+        "train_mean_abs_relp": 0.05967756733298302
+      }
+    ],
+    "output": [
+      {
+        "kind": "head",
+        "layer": 31,
+        "head": 3,
+        "component": "blocks.31.attn.hook_result",
+        "train_mean_abs_relp": 0.27362942695617676
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.16948385536670685
+      },
+      {
+        "kind": "head",
+        "layer": 29,
+        "head": 24,
+        "component": "blocks.29.attn.hook_result",
+        "train_mean_abs_relp": 0.07395734637975693
+      },
+      {
+        "kind": "head",
+        "layer": 35,
+        "head": 25,
+        "component": "blocks.35.attn.hook_result",
+        "train_mean_abs_relp": 0.07323841005563736
+      },
+      {
+        "kind": "head",
+        "layer": 26,
+        "head": 20,
+        "component": "blocks.26.attn.hook_result",
+        "train_mean_abs_relp": 0.06150389462709427
+      },
+      {
+        "kind": "mlp",
+        "layer": 29,
+        "head": null,
+        "component": "blocks.29.hook_mlp_out",
+        "train_mean_abs_relp": 0.20634916424751282
+      },
+      {
+        "kind": "mlp",
+        "layer": 31,
+        "head": null,
+        "component": "blocks.31.hook_mlp_out",
+        "train_mean_abs_relp": 0.13460172712802887
+      },
+      {
+        "kind": "mlp",
+        "layer": 30,
+        "head": null,
+        "component": "blocks.30.hook_mlp_out",
+        "train_mean_abs_relp": 0.09568759799003601
+      },
+      {
+        "kind": "mlp",
+        "layer": 35,
+        "head": null,
+        "component": "blocks.35.hook_mlp_out",
+        "train_mean_abs_relp": 0.08270085602998734
+      },
+      {
+        "kind": "mlp",
+        "layer": 28,
+        "head": null,
+        "component": "blocks.28.hook_mlp_out",
+        "train_mean_abs_relp": 0.07399976253509521
+      }
+    ]
+  },
+  "3": {
+    "all": [
+      {
+        "kind": "head",
+        "layer": 31,
+        "head": 3,
+        "component": "blocks.31.attn.hook_result",
+        "train_mean_abs_relp": 0.2755696177482605
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.1968466192483902
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 10,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.10637597739696503
+      },
+      {
+        "kind": "head",
+        "layer": 29,
+        "head": 24,
+        "component": "blocks.29.attn.hook_result",
+        "train_mean_abs_relp": 0.0733395516872406
+      },
+      {
+        "kind": "head",
+        "layer": 10,
+        "head": 21,
+        "component": "blocks.10.attn.hook_result",
+        "train_mean_abs_relp": 0.07328362762928009
+      },
+      {
+        "kind": "mlp",
+        "layer": 29,
+        "head": null,
+        "component": "blocks.29.hook_mlp_out",
+        "train_mean_abs_relp": 0.22316765785217285
+      },
+      {
+        "kind": "mlp",
+        "layer": 0,
+        "head": null,
+        "component": "blocks.0.hook_mlp_out",
+        "train_mean_abs_relp": 0.1653626412153244
+      },
+      {
+        "kind": "mlp",
+        "layer": 31,
+        "head": null,
+        "component": "blocks.31.hook_mlp_out",
+        "train_mean_abs_relp": 0.1308668553829193
+      },
+      {
+        "kind": "mlp",
+        "layer": 30,
+        "head": null,
+        "component": "blocks.30.hook_mlp_out",
+        "train_mean_abs_relp": 0.11920412629842758
+      },
+      {
+        "kind": "mlp",
+        "layer": 8,
+        "head": null,
+        "component": "blocks.8.hook_mlp_out",
+        "train_mean_abs_relp": 0.10494939982891083
+      }
+    ],
+    "subject": [
+      {
+        "kind": "head",
+        "layer": 10,
+        "head": 21,
+        "component": "blocks.10.attn.hook_result",
+        "train_mean_abs_relp": 0.0710616186261177
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 10,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.07104120403528214
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 9,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.045166950672864914
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 24,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.033724937587976456
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.02633156254887581
+      },
+      {
+        "kind": "mlp",
+        "layer": 0,
+        "head": null,
+        "component": "blocks.0.hook_mlp_out",
+        "train_mean_abs_relp": 0.16554395854473114
+      },
+      {
+        "kind": "mlp",
+        "layer": 8,
+        "head": null,
+        "component": "blocks.8.hook_mlp_out",
+        "train_mean_abs_relp": 0.10392992198467255
+      },
+      {
+        "kind": "mlp",
+        "layer": 23,
+        "head": null,
+        "component": "blocks.23.hook_mlp_out",
+        "train_mean_abs_relp": 0.09456471353769302
+      },
+      {
+        "kind": "mlp",
+        "layer": 22,
+        "head": null,
+        "component": "blocks.22.hook_mlp_out",
+        "train_mean_abs_relp": 0.06285303086042404
+      },
+      {
+        "kind": "mlp",
+        "layer": 10,
+        "head": null,
+        "component": "blocks.10.hook_mlp_out",
+        "train_mean_abs_relp": 0.0613621287047863
+      }
+    ],
+    "output": [
+      {
+        "kind": "head",
+        "layer": 31,
+        "head": 3,
+        "component": "blocks.31.attn.hook_result",
+        "train_mean_abs_relp": 0.27448832988739014
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.17051447927951813
+      },
+      {
+        "kind": "head",
+        "layer": 35,
+        "head": 25,
+        "component": "blocks.35.attn.hook_result",
+        "train_mean_abs_relp": 0.07287236303091049
+      },
+      {
+        "kind": "head",
+        "layer": 29,
+        "head": 24,
+        "component": "blocks.29.attn.hook_result",
+        "train_mean_abs_relp": 0.07205114513635635
+      },
+      {
+        "kind": "head",
+        "layer": 26,
+        "head": 20,
+        "component": "blocks.26.attn.hook_result",
+        "train_mean_abs_relp": 0.06202654168009758
+      },
+      {
+        "kind": "mlp",
+        "layer": 29,
+        "head": null,
+        "component": "blocks.29.hook_mlp_out",
+        "train_mean_abs_relp": 0.19785253703594208
+      },
+      {
+        "kind": "mlp",
+        "layer": 31,
+        "head": null,
+        "component": "blocks.31.hook_mlp_out",
+        "train_mean_abs_relp": 0.13008160889148712
+      },
+      {
+        "kind": "mlp",
+        "layer": 30,
+        "head": null,
+        "component": "blocks.30.hook_mlp_out",
+        "train_mean_abs_relp": 0.10409876704216003
+      },
+      {
+        "kind": "mlp",
+        "layer": 35,
+        "head": null,
+        "component": "blocks.35.hook_mlp_out",
+        "train_mean_abs_relp": 0.08389110863208771
+      },
+      {
+        "kind": "mlp",
+        "layer": 28,
+        "head": null,
+        "component": "blocks.28.hook_mlp_out",
+        "train_mean_abs_relp": 0.08115638792514801
+      }
+    ]
+  },
+  "4": {
+    "all": [
+      {
+        "kind": "head",
+        "layer": 31,
+        "head": 3,
+        "component": "blocks.31.attn.hook_result",
+        "train_mean_abs_relp": 0.27639806270599365
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.20297662913799286
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 10,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.11249911785125732
+      },
+      {
+        "kind": "head",
+        "layer": 29,
+        "head": 24,
+        "component": "blocks.29.attn.hook_result",
+        "train_mean_abs_relp": 0.07599461078643799
+      },
+      {
+        "kind": "head",
+        "layer": 10,
+        "head": 21,
+        "component": "blocks.10.attn.hook_result",
+        "train_mean_abs_relp": 0.07557592540979385
+      },
+      {
+        "kind": "mlp",
+        "layer": 29,
+        "head": null,
+        "component": "blocks.29.hook_mlp_out",
+        "train_mean_abs_relp": 0.22205542027950287
+      },
+      {
+        "kind": "mlp",
+        "layer": 0,
+        "head": null,
+        "component": "blocks.0.hook_mlp_out",
+        "train_mean_abs_relp": 0.17799922823905945
+      },
+      {
+        "kind": "mlp",
+        "layer": 31,
+        "head": null,
+        "component": "blocks.31.hook_mlp_out",
+        "train_mean_abs_relp": 0.12600396573543549
+      },
+      {
+        "kind": "mlp",
+        "layer": 30,
+        "head": null,
+        "component": "blocks.30.hook_mlp_out",
+        "train_mean_abs_relp": 0.1252630650997162
+      },
+      {
+        "kind": "mlp",
+        "layer": 8,
+        "head": null,
+        "component": "blocks.8.hook_mlp_out",
+        "train_mean_abs_relp": 0.10860898345708847
+      }
+    ],
+    "subject": [
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 10,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.07577268034219742
+      },
+      {
+        "kind": "head",
+        "layer": 10,
+        "head": 21,
+        "component": "blocks.10.attn.hook_result",
+        "train_mean_abs_relp": 0.07317539304494858
+      },
+      {
+        "kind": "head",
+        "layer": 23,
+        "head": 9,
+        "component": "blocks.23.attn.hook_result",
+        "train_mean_abs_relp": 0.04766421765089035
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 24,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.03527728095650673
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.02716175466775894
+      },
+      {
+        "kind": "mlp",
+        "layer": 0,
+        "head": null,
+        "component": "blocks.0.hook_mlp_out",
+        "train_mean_abs_relp": 0.17811094224452972
+      },
+      {
+        "kind": "mlp",
+        "layer": 8,
+        "head": null,
+        "component": "blocks.8.hook_mlp_out",
+        "train_mean_abs_relp": 0.10751315951347351
+      },
+      {
+        "kind": "mlp",
+        "layer": 23,
+        "head": null,
+        "component": "blocks.23.hook_mlp_out",
+        "train_mean_abs_relp": 0.09638625383377075
+      },
+      {
+        "kind": "mlp",
+        "layer": 10,
+        "head": null,
+        "component": "blocks.10.hook_mlp_out",
+        "train_mean_abs_relp": 0.06438847631216049
+      },
+      {
+        "kind": "mlp",
+        "layer": 22,
+        "head": null,
+        "component": "blocks.22.hook_mlp_out",
+        "train_mean_abs_relp": 0.06403762847185135
+      }
+    ],
+    "output": [
+      {
+        "kind": "head",
+        "layer": 31,
+        "head": 3,
+        "component": "blocks.31.attn.hook_result",
+        "train_mean_abs_relp": 0.2753673195838928
+      },
+      {
+        "kind": "head",
+        "layer": 24,
+        "head": 26,
+        "component": "blocks.24.attn.hook_result",
+        "train_mean_abs_relp": 0.17581476271152496
+      },
+      {
+        "kind": "head",
+        "layer": 29,
+        "head": 24,
+        "component": "blocks.29.attn.hook_result",
+        "train_mean_abs_relp": 0.0746883824467659
+      },
+      {
+        "kind": "head",
+        "layer": 35,
+        "head": 25,
+        "component": "blocks.35.attn.hook_result",
+        "train_mean_abs_relp": 0.06959235668182373
+      },
+      {
+        "kind": "head",
+        "layer": 26,
+        "head": 20,
+        "component": "blocks.26.attn.hook_result",
+        "train_mean_abs_relp": 0.06439214944839478
+      },
+      {
+        "kind": "mlp",
+        "layer": 29,
+        "head": null,
+        "component": "blocks.29.hook_mlp_out",
+        "train_mean_abs_relp": 0.19595815241336823
+      },
+      {
+        "kind": "mlp",
+        "layer": 31,
+        "head": null,
+        "component": "blocks.31.hook_mlp_out",
+        "train_mean_abs_relp": 0.12547530233860016
+      },
+      {
+        "kind": "mlp",
+        "layer": 30,
+        "head": null,
+        "component": "blocks.30.hook_mlp_out",
+        "train_mean_abs_relp": 0.10957637429237366
+      },
+      {
+        "kind": "mlp",
+        "layer": 28,
+        "head": null,
+        "component": "blocks.28.hook_mlp_out",
+        "train_mean_abs_relp": 0.08597118407487869
+      },
+      {
+        "kind": "mlp",
+        "layer": 35,
+        "head": null,
+        "component": "blocks.35.hook_mlp_out",
+        "train_mean_abs_relp": 0.08317218720912933
+      }
+    ]
+  }
+}

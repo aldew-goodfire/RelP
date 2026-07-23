@@ -1,0 +1,43 @@
+{
+  "relation": "country-to-capital",
+  "prompt_template": "The capital of {country} is",
+  "candidate_origin": "cross-relation experiment",
+  "results": [
+    {
+      "candidate": "L29H6",
+      "num_pairs": 43,
+      "mean_output_position_recovery": 0.009281166829168797,
+      "median_output_position_recovery": 0.004807692486792803,
+      "positive_output_recovery_fraction": 0.7441860437393188,
+      "mean_all_position_recovery": 0.00965522788465023,
+      "mean_output_to_subject_attention": 0.17195431888103485,
+      "mean_output_relp_score": 0.01299701351672411,
+      "relp_rank_of_1152_heads": 20,
+      "output_folds_selected": 0
+    },
+    {
+      "candidate": "L26H20",
+      "num_pairs": 43,
+      "mean_output_position_recovery": 0.03440006449818611,
+      "median_output_position_recovery": 0.03146853297948837,
+      "positive_output_recovery_fraction": 0.9767441749572754,
+      "mean_all_position_recovery": 0.035846151411533356,
+      "mean_output_to_subject_attention": 0.3733145296573639,
+      "mean_output_relp_score": 0.06250317394733429,
+      "relp_rank_of_1152_heads": 5,
+      "output_folds_selected": 5
+    },
+    {
+      "candidate": "L35H25",
+      "num_pairs": 43,
+      "mean_output_position_recovery": 0.05868849530816078,
+      "median_output_position_recovery": 0.05637254938483238,
+      "positive_output_recovery_fraction": 1.0,
+      "mean_all_position_recovery": 0.05868849530816078,
+      "mean_output_to_subject_attention": 0.054223138839006424,
+      "mean_output_relp_score": 0.07168690860271454,
+      "relp_rank_of_1152_heads": 4,
+      "output_folds_selected": 5
+    }
+  ]
+}

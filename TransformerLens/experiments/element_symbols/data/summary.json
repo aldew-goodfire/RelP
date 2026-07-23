@@ -1,0 +1,10 @@
+{
+  "model": "models/Qwen3-4B",
+  "relation": "chemical element -> symbol",
+  "prompt_template": "The chemical symbol for {subject} is",
+  "source_rows": 118,
+  "single_token_subject_and_answer": 18,
+  "correctly_predicted": 18,
+  "matched_pairs": 18,
+  "seed": 0
+}

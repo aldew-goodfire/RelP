@@ -1,0 +1,174 @@
+{
+  "num_prompts": 43,
+  "query_position": "final prompt token (' is')",
+  "key_position": "country token",
+  "top_heads": [
+    {
+      "candidate": "L24H26",
+      "layer": 24,
+      "head": 26,
+      "mean_output_to_subject_attention": 0.8793840408325195
+    },
+    {
+      "candidate": "L1H4",
+      "layer": 1,
+      "head": 4,
+      "mean_output_to_subject_attention": 0.8670434355735779
+    },
+    {
+      "candidate": "L6H21",
+      "layer": 6,
+      "head": 21,
+      "mean_output_to_subject_attention": 0.8545480966567993
+    },
+    {
+      "candidate": "L2H19",
+      "layer": 2,
+      "head": 19,
+      "mean_output_to_subject_attention": 0.8351054787635803
+    },
+    {
+      "candidate": "L3H3",
+      "layer": 3,
+      "head": 3,
+      "mean_output_to_subject_attention": 0.8252657651901245
+    },
+    {
+      "candidate": "L0H1",
+      "layer": 0,
+      "head": 1,
+      "mean_output_to_subject_attention": 0.8251911997795105
+    },
+    {
+      "candidate": "L5H18",
+      "layer": 5,
+      "head": 18,
+      "mean_output_to_subject_attention": 0.817139744758606
+    },
+    {
+      "candidate": "L14H10",
+      "layer": 14,
+      "head": 10,
+      "mean_output_to_subject_attention": 0.7844180464744568
+    },
+    {
+      "candidate": "L8H29",
+      "layer": 8,
+      "head": 29,
+      "mean_output_to_subject_attention": 0.7704249620437622
+    },
+    {
+      "candidate": "L12H0",
+      "layer": 12,
+      "head": 0,
+      "mean_output_to_subject_attention": 0.7587625980377197
+    },
+    {
+      "candidate": "L3H16",
+      "layer": 3,
+      "head": 16,
+      "mean_output_to_subject_attention": 0.7286758422851562
+    },
+    {
+      "candidate": "L6H20",
+      "layer": 6,
+      "head": 20,
+      "mean_output_to_subject_attention": 0.6567301750183105
+    },
+    {
+      "candidate": "L11H26",
+      "layer": 11,
+      "head": 26,
+      "mean_output_to_subject_attention": 0.6421448588371277
+    },
+    {
+      "candidate": "L6H16",
+      "layer": 6,
+      "head": 16,
+      "mean_output_to_subject_attention": 0.6409138441085815
+    },
+    {
+      "candidate": "L9H15",
+      "layer": 9,
+      "head": 15,
+      "mean_output_to_subject_attention": 0.6129457354545593
+    },
+    {
+      "candidate": "L19H20",
+      "layer": 19,
+      "head": 20,
+      "mean_output_to_subject_attention": 0.6085619926452637
+    },
+    {
+      "candidate": "L14H23",
+      "layer": 14,
+      "head": 23,
+      "mean_output_to_subject_attention": 0.5886893272399902
+    },
+    {
+      "candidate": "L6H24",
+      "layer": 6,
+      "head": 24,
+      "mean_output_to_subject_attention": 0.5645455121994019
+    },
+    {
+      "candidate": "L0H24",
+      "layer": 0,
+      "head": 24,
+      "mean_output_to_subject_attention": 0.5532676577568054
+    },
+    {
+      "candidate": "L20H8",
+      "layer": 20,
+      "head": 8,
+      "mean_output_to_subject_attention": 0.5435501337051392
+    }
+  ],
+  "selected_candidate_heads": [
+    {
+      "candidate": "L24H26",
+      "mean_output_to_subject_attention": 0.8793840408325195,
+      "rank_of_1152_heads": 1
+    },
+    {
+      "candidate": "L23H10",
+      "mean_output_to_subject_attention": 0.4035632908344269,
+      "rank_of_1152_heads": 38
+    },
+    {
+      "candidate": "L26H20",
+      "mean_output_to_subject_attention": 0.3738935589790344,
+      "rank_of_1152_heads": 42
+    },
+    {
+      "candidate": "L29H24",
+      "mean_output_to_subject_attention": 0.3158613443374634,
+      "rank_of_1152_heads": 58
+    },
+    {
+      "candidate": "L31H3",
+      "mean_output_to_subject_attention": 0.1992860585451126,
+      "rank_of_1152_heads": 109
+    },
+    {
+      "candidate": "L23H9",
+      "mean_output_to_subject_attention": 0.12927085161209106,
+      "rank_of_1152_heads": 205
+    },
+    {
+      "candidate": "L35H25",
+      "mean_output_to_subject_attention": 0.05486415699124336,
+      "rank_of_1152_heads": 441
+    },
+    {
+      "candidate": "L10H21",
+      "mean_output_to_subject_attention": 0.022138061001896858,
+      "rank_of_1152_heads": 679
+    },
+    {
+      "candidate": "L24H24",
+      "mean_output_to_subject_attention": 0.011582551524043083,
+      "rank_of_1152_heads": 817
+    }
+  ]
+}

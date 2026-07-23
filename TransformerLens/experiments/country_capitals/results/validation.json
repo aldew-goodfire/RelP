@@ -1,0 +1,85 @@
+{
+  "pair_id": 0,
+  "clean_country": "Syria",
+  "counterfactual_country": "Finland",
+  "num_candidates": 10,
+  "relp_exact_pearson": 0.4396730959415436,
+  "attribution_exact_pearson": -0.18959926068782806,
+  "components": [
+    {
+      "component": "blocks.31.attn.hook_result",
+      "head": 3,
+      "score": 0.314453125,
+      "relp_score": 0.314453125,
+      "attribution_score": 0.166015625,
+      "exact_patch_score": 0.2593984962406015
+    },
+    {
+      "component": "blocks.24.attn.hook_result",
+      "head": 26,
+      "score": 0.224609375,
+      "relp_score": 0.224609375,
+      "attribution_score": 0.06884765625,
+      "exact_patch_score": 0.21052631578947367
+    },
+    {
+      "component": "blocks.23.attn.hook_result",
+      "head": 10,
+      "score": 0.1318359375,
+      "relp_score": 0.1318359375,
+      "attribution_score": 0.03564453125,
+      "exact_patch_score": 0.05263157894736842
+    },
+    {
+      "component": "blocks.10.attn.hook_result",
+      "head": 21,
+      "score": -0.1318359375,
+      "relp_score": -0.1318359375,
+      "attribution_score": 0.03662109375,
+      "exact_patch_score": 0.007518796992481203
+    },
+    {
+      "component": "blocks.29.attn.hook_result",
+      "head": 24,
+      "score": 0.11767578125,
+      "relp_score": 0.11767578125,
+      "attribution_score": 0.0260009765625,
+      "exact_patch_score": 0.045112781954887216
+    },
+    {
+      "component": "blocks.0.hook_mlp_out",
+      "score": 0.2158203125,
+      "relp_score": 0.2158203125,
+      "attribution_score": -0.00921630859375,
+      "exact_patch_score": 1.0018796992481203
+    },
+    {
+      "component": "blocks.29.hook_mlp_out",
+      "score": 0.1328125,
+      "relp_score": 0.1328125,
+      "attribution_score": 0.035888671875,
+      "exact_patch_score": 0.05827067669172932
+    },
+    {
+      "component": "blocks.31.hook_mlp_out",
+      "score": 0.1298828125,
+      "relp_score": 0.1298828125,
+      "attribution_score": 0.00110626220703125,
+      "exact_patch_score": 0.06203007518796992
+    },
+    {
+      "component": "blocks.23.hook_mlp_out",
+      "score": 0.1171875,
+      "relp_score": 0.1171875,
+      "attribution_score": 0.0634765625,
+      "exact_patch_score": 0.09586466165413533
+    },
+    {
+      "component": "blocks.8.hook_mlp_out",
+      "score": 0.11279296875,
+      "relp_score": 0.11279296875,
+      "attribution_score": 0.0810546875,
+      "exact_patch_score": 0.19360902255639098
+    }
+  ]
+}

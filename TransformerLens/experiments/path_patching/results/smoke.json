@@ -1,0 +1,161 @@
+{
+  "model": "models/Qwen3-4B",
+  "seed": 17,
+  "max_examples_per_path_template": 2,
+  "gqa_note": "Qwen3-4B has 32 query heads and 8 KV heads; H26 uses KV group 6 and H3 uses KV group 0. K/V interventions therefore affect the four query heads sharing that KV group.",
+  "results": [
+    {
+      "spec": {
+        "name": "MLP0(subject)->L24H26.K",
+        "family": "subject-to-l24",
+        "intervention": "subject",
+        "source": "blocks.0.hook_mlp_out",
+        "source_position": "subject",
+        "receiver": "blocks.24.attn.hook_k",
+        "receiver_position": "subject",
+        "source_head": null,
+        "receiver_head": 6,
+        "random_receiver_head": 1,
+        "random_receiver": null
+      },
+      "template": "lookup",
+      "num_examples": 2,
+      "example_ids": [
+        0,
+        1
+      ],
+      "baseline_denominator": {
+        "n": 2,
+        "mean": 25.3125,
+        "median": 25.3125,
+        "positive_fraction": 1.0,
+        "values": [
+          23.625,
+          27.0
+        ]
+      },
+      "scores": {
+        "source_node_restore": {
+          "n": 2,
+          "mean": 0.95703125,
+          "median": 0.95703125,
+          "positive_fraction": 1.0,
+          "values": [
+            0.9296875,
+            0.984375
+          ]
+        },
+        "path_restore": {
+          "n": 2,
+          "mean": 0.0,
+          "median": 0.0,
+          "positive_fraction": 0.0,
+          "values": [
+            0.0,
+            0.0
+          ]
+        },
+        "wrong_position_restore": {
+          "n": 2,
+          "mean": 0.0,
+          "median": 0.0,
+          "positive_fraction": 0.0,
+          "values": [
+            0.0,
+            0.0
+          ]
+        },
+        "shuffled_restore": {
+          "n": 2,
+          "mean": 0.0,
+          "median": 0.0,
+          "positive_fraction": 0.0,
+          "values": [
+            0.0,
+            0.0
+          ]
+        },
+        "receiver_node_restore": {
+          "n": 2,
+          "mean": 0.00131988525390625,
+          "median": 0.00131988525390625,
+          "positive_fraction": 0.5,
+          "values": [
+            0.0026397705078125,
+            0.0
+          ]
+        },
+        "source_node_corrupt": {
+          "n": 2,
+          "mean": 1.0,
+          "median": 1.0,
+          "positive_fraction": 1.0,
+          "values": [
+            1.0,
+            1.0
+          ]
+        },
+        "path_corrupt": {
+          "n": 2,
+          "mean": 0.0023193359375,
+          "median": 0.0023193359375,
+          "positive_fraction": 0.5,
+          "values": [
+            0.0,
+            0.004638671875
+          ]
+        },
+        "wrong_position_corrupt": {
+          "n": 2,
+          "mean": 0.0,
+          "median": 0.0,
+          "positive_fraction": 0.0,
+          "values": [
+            0.0,
+            0.0
+          ]
+        },
+        "shuffled_corrupt": {
+          "n": 2,
+          "mean": 0.0,
+          "median": 0.0,
+          "positive_fraction": 0.0,
+          "values": [
+            0.0,
+            0.0
+          ]
+        },
+        "receiver_node_corrupt": {
+          "n": 2,
+          "mean": 0.0,
+          "median": 0.0,
+          "positive_fraction": 0.0,
+          "values": [
+            0.0,
+            0.0
+          ]
+        },
+        "random_path_restore": {
+          "n": 2,
+          "mean": 0.0,
+          "median": 0.0,
+          "positive_fraction": 0.0,
+          "values": [
+            0.0,
+            0.0
+          ]
+        },
+        "random_path_corrupt": {
+          "n": 2,
+          "mean": 0.00131988525390625,
+          "median": 0.00131988525390625,
+          "positive_fraction": 0.5,
+          "values": [
+            0.0026397705078125,
+            0.0
+          ]
+        }
+      }
+    }
+  ]
+}

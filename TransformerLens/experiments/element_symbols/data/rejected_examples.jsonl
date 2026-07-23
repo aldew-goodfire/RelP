@@ -1,0 +1,100 @@
+{"subject": "Hydrogen", "answer": "H", "status": "rejected_tokenization", "subject_tokens": ["\u0120Hydro", "gen"], "answer_tokens": ["\u0120H"]}
+{"subject": "Helium", "answer": "He", "status": "rejected_tokenization", "subject_tokens": ["\u0120Hel", "ium"], "answer_tokens": ["\u0120He"]}
+{"subject": "Lithium", "answer": "Li", "status": "rejected_tokenization", "subject_tokens": ["\u0120Lith", "ium"], "answer_tokens": ["\u0120Li"]}
+{"subject": "Beryllium", "answer": "Be", "status": "rejected_tokenization", "subject_tokens": ["\u0120B", "ery", "ll", "ium"], "answer_tokens": ["\u0120Be"]}
+{"subject": "Boron", "answer": "B", "status": "rejected_tokenization", "subject_tokens": ["\u0120Bor", "on"], "answer_tokens": ["\u0120B"]}
+{"subject": "Nitrogen", "answer": "N", "status": "rejected_tokenization", "subject_tokens": ["\u0120Nit", "rogen"], "answer_tokens": ["\u0120N"]}
+{"subject": "Fluorine", "answer": "F", "status": "rejected_tokenization", "subject_tokens": ["\u0120Flu", "or", "ine"], "answer_tokens": ["\u0120F"]}
+{"subject": "Magnesium", "answer": "Mg", "status": "rejected_tokenization", "subject_tokens": ["\u0120Magn", "esium"], "answer_tokens": ["\u0120Mg"]}
+{"subject": "Phosphorus", "answer": "P", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ph", "osph", "orus"], "answer_tokens": ["\u0120P"]}
+{"subject": "Sulfur", "answer": "S", "status": "rejected_tokenization", "subject_tokens": ["\u0120S", "ulf", "ur"], "answer_tokens": ["\u0120S"]}
+{"subject": "Chlorine", "answer": "Cl", "status": "rejected_tokenization", "subject_tokens": ["\u0120Chlor", "ine"], "answer_tokens": ["\u0120Cl"]}
+{"subject": "Argon", "answer": "Ar", "status": "rejected_tokenization", "subject_tokens": ["\u0120Arg", "on"], "answer_tokens": ["\u0120Ar"]}
+{"subject": "Potassium", "answer": "K", "status": "rejected_tokenization", "subject_tokens": ["\u0120Pot", "assium"], "answer_tokens": ["\u0120K"]}
+{"subject": "Scandium", "answer": "Sc", "status": "rejected_tokenization", "subject_tokens": ["\u0120Sc", "and", "ium"], "answer_tokens": ["\u0120Sc"]}
+{"subject": "Vanadium", "answer": "V", "status": "rejected_tokenization", "subject_tokens": ["\u0120Van", "adium"], "answer_tokens": ["\u0120V"]}
+{"subject": "Manganese", "answer": "Mn", "status": "rejected_tokenization", "subject_tokens": ["\u0120M", "anganese"], "answer_tokens": ["\u0120Mn"]}
+{"subject": "Cobalt", "answer": "Co", "status": "rejected_tokenization", "subject_tokens": ["\u0120Cob", "alt"], "answer_tokens": ["\u0120Co"]}
+{"subject": "Zinc", "answer": "Zn", "status": "rejected_tokenization", "subject_tokens": ["\u0120Zinc"], "answer_tokens": ["\u0120Z", "n"]}
+{"subject": "Gallium", "answer": "Ga", "status": "rejected_tokenization", "subject_tokens": ["\u0120Gall", "ium"], "answer_tokens": ["\u0120Ga"]}
+{"subject": "Germanium", "answer": "Ge", "status": "rejected_tokenization", "subject_tokens": ["\u0120German", "ium"], "answer_tokens": ["\u0120Ge"]}
+{"subject": "Arsenic", "answer": "As", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ar", "sen", "ic"], "answer_tokens": ["\u0120As"]}
+{"subject": "Bromine", "answer": "Br", "status": "rejected_tokenization", "subject_tokens": ["\u0120Brom", "ine"], "answer_tokens": ["\u0120Br"]}
+{"subject": "Krypton", "answer": "Kr", "status": "rejected_tokenization", "subject_tokens": ["\u0120K", "rypton"], "answer_tokens": ["\u0120Kr"]}
+{"subject": "Rubidium", "answer": "Rb", "status": "rejected_tokenization", "subject_tokens": ["\u0120Rub", "id", "ium"], "answer_tokens": ["\u0120R", "b"]}
+{"subject": "Strontium", "answer": "Sr", "status": "rejected_tokenization", "subject_tokens": ["\u0120Str", "ont", "ium"], "answer_tokens": ["\u0120Sr"]}
+{"subject": "Yttrium", "answer": "Y", "status": "rejected_tokenization", "subject_tokens": ["\u0120Y", "t", "tr", "ium"], "answer_tokens": ["\u0120Y"]}
+{"subject": "Zirconium", "answer": "Zr", "status": "rejected_tokenization", "subject_tokens": ["\u0120Z", "ircon", "ium"], "answer_tokens": ["\u0120Z", "r"]}
+{"subject": "Niobium", "answer": "Nb", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ni", "ob", "ium"], "answer_tokens": ["\u0120Nb"]}
+{"subject": "Molybdenum", "answer": "Mo", "status": "rejected_tokenization", "subject_tokens": ["\u0120M", "oly", "b", "den", "um"], "answer_tokens": ["\u0120Mo"]}
+{"subject": "Technetium", "answer": "Tc", "status": "rejected_tokenization", "subject_tokens": ["\u0120Techn", "et", "ium"], "answer_tokens": ["\u0120T", "c"]}
+{"subject": "Ruthenium", "answer": "Ru", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ruth", "en", "ium"], "answer_tokens": ["\u0120Ru"]}
+{"subject": "Rhodium", "answer": "Rh", "status": "rejected_tokenization", "subject_tokens": ["\u0120Rh", "odium"], "answer_tokens": ["\u0120Rh"]}
+{"subject": "Palladium", "answer": "Pd", "status": "rejected_tokenization", "subject_tokens": ["\u0120Pall", "adium"], "answer_tokens": ["\u0120P", "d"]}
+{"subject": "Cadmium", "answer": "Cd", "status": "rejected_tokenization", "subject_tokens": ["\u0120Cad", "mium"], "answer_tokens": ["\u0120Cd"]}
+{"subject": "Indium", "answer": "In", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ind", "ium"], "answer_tokens": ["\u0120In"]}
+{"subject": "Antimony", "answer": "Sb", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ant", "imony"], "answer_tokens": ["\u0120S", "b"]}
+{"subject": "Tellurium", "answer": "Te", "status": "rejected_tokenization", "subject_tokens": ["\u0120Tell", "ur", "ium"], "answer_tokens": ["\u0120Te"]}
+{"subject": "Iodine", "answer": "I", "status": "rejected_tokenization", "subject_tokens": ["\u0120I", "od", "ine"], "answer_tokens": ["\u0120I"]}
+{"subject": "Xenon", "answer": "Xe", "status": "rejected_tokenization", "subject_tokens": ["\u0120Xen", "on"], "answer_tokens": ["\u0120X", "e"]}
+{"subject": "Cesium", "answer": "Cs", "status": "rejected_tokenization", "subject_tokens": ["\u0120C", "esium"], "answer_tokens": ["\u0120Cs"]}
+{"subject": "Barium", "answer": "Ba", "status": "rejected_tokenization", "subject_tokens": ["\u0120Bar", "ium"], "answer_tokens": ["\u0120Ba"]}
+{"subject": "Lanthanum", "answer": "La", "status": "rejected_tokenization", "subject_tokens": ["\u0120L", "anth", "an", "um"], "answer_tokens": ["\u0120La"]}
+{"subject": "Cerium", "answer": "Ce", "status": "rejected_tokenization", "subject_tokens": ["\u0120Cer", "ium"], "answer_tokens": ["\u0120Ce"]}
+{"subject": "Praseodymium", "answer": "Pr", "status": "rejected_tokenization", "subject_tokens": ["\u0120Pr", "ase", "ody", "mium"], "answer_tokens": ["\u0120Pr"]}
+{"subject": "Neodymium", "answer": "Nd", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ne", "ody", "mium"], "answer_tokens": ["\u0120Nd"]}
+{"subject": "Promethium", "answer": "Pm", "status": "rejected_tokenization", "subject_tokens": ["\u0120Prom", "eth", "ium"], "answer_tokens": ["\u0120P", "m"]}
+{"subject": "Samarium", "answer": "Sm", "status": "rejected_tokenization", "subject_tokens": ["\u0120Sam", "arium"], "answer_tokens": ["\u0120Sm"]}
+{"subject": "Europium", "answer": "Eu", "status": "rejected_tokenization", "subject_tokens": ["\u0120Europ", "ium"], "answer_tokens": ["\u0120Eu"]}
+{"subject": "Gadolinium", "answer": "Gd", "status": "rejected_tokenization", "subject_tokens": ["\u0120Gad", "olin", "ium"], "answer_tokens": ["\u0120G", "d"]}
+{"subject": "Terbium", "answer": "Tb", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ter", "b", "ium"], "answer_tokens": ["\u0120Tb"]}
+{"subject": "Dysprosium", "answer": "Dy", "status": "rejected_tokenization", "subject_tokens": ["\u0120Dys", "pro", "s", "ium"], "answer_tokens": ["\u0120Dy"]}
+{"subject": "Holmium", "answer": "Ho", "status": "rejected_tokenization", "subject_tokens": ["\u0120Hol", "mium"], "answer_tokens": ["\u0120Ho"]}
+{"subject": "Erbium", "answer": "Er", "status": "rejected_tokenization", "subject_tokens": ["\u0120Er", "b", "ium"], "answer_tokens": ["\u0120Er"]}
+{"subject": "Thulium", "answer": "Tm", "status": "rejected_tokenization", "subject_tokens": ["\u0120Th", "ul", "ium"], "answer_tokens": ["\u0120T", "m"]}
+{"subject": "Ytterbium", "answer": "Yb", "status": "rejected_tokenization", "subject_tokens": ["\u0120Y", "t", "ter", "b", "ium"], "answer_tokens": ["\u0120Y", "b"]}
+{"subject": "Lutetium", "answer": "Lu", "status": "rejected_tokenization", "subject_tokens": ["\u0120L", "ut", "et", "ium"], "answer_tokens": ["\u0120Lu"]}
+{"subject": "Hafnium", "answer": "Hf", "status": "rejected_tokenization", "subject_tokens": ["\u0120H", "af", "n", "ium"], "answer_tokens": ["\u0120H", "f"]}
+{"subject": "Tantalum", "answer": "Ta", "status": "rejected_tokenization", "subject_tokens": ["\u0120T", "antal", "um"], "answer_tokens": ["\u0120Ta"]}
+{"subject": "Tungsten", "answer": "W", "status": "rejected_tokenization", "subject_tokens": ["\u0120T", "ung", "sten"], "answer_tokens": ["\u0120W"]}
+{"subject": "Rhenium", "answer": "Re", "status": "rejected_tokenization", "subject_tokens": ["\u0120R", "hen", "ium"], "answer_tokens": ["\u0120Re"]}
+{"subject": "Osmium", "answer": "Os", "status": "rejected_tokenization", "subject_tokens": ["\u0120O", "sm", "ium"], "answer_tokens": ["\u0120Os"]}
+{"subject": "Iridium", "answer": "Ir", "status": "rejected_tokenization", "subject_tokens": ["\u0120I", "rid", "ium"], "answer_tokens": ["\u0120Ir"]}
+{"subject": "Mercury", "answer": "Hg", "status": "rejected_tokenization", "subject_tokens": ["\u0120Mercury"], "answer_tokens": ["\u0120H", "g"]}
+{"subject": "Thallium", "answer": "Tl", "status": "rejected_tokenization", "subject_tokens": ["\u0120Th", "all", "ium"], "answer_tokens": ["\u0120T", "l"]}
+{"subject": "Bismuth", "answer": "Bi", "status": "rejected_tokenization", "subject_tokens": ["\u0120B", "ism", "uth"], "answer_tokens": ["\u0120Bi"]}
+{"subject": "Polonium", "answer": "Po", "status": "rejected_tokenization", "subject_tokens": ["\u0120Pol", "onium"], "answer_tokens": ["\u0120Po"]}
+{"subject": "Astatine", "answer": "At", "status": "rejected_tokenization", "subject_tokens": ["\u0120A", "stat", "ine"], "answer_tokens": ["\u0120At"]}
+{"subject": "Radon", "answer": "Rn", "status": "rejected_tokenization", "subject_tokens": ["\u0120Rad", "on"], "answer_tokens": ["\u0120R", "n"]}
+{"subject": "Francium", "answer": "Fr", "status": "rejected_tokenization", "subject_tokens": ["\u0120Franc", "ium"], "answer_tokens": ["\u0120Fr"]}
+{"subject": "Radium", "answer": "Ra", "status": "rejected_tokenization", "subject_tokens": ["\u0120R", "adium"], "answer_tokens": ["\u0120Ra"]}
+{"subject": "Actinium", "answer": "Ac", "status": "rejected_tokenization", "subject_tokens": ["\u0120Act", "inium"], "answer_tokens": ["\u0120Ac"]}
+{"subject": "Thorium", "answer": "Th", "status": "rejected_tokenization", "subject_tokens": ["\u0120Thor", "ium"], "answer_tokens": ["\u0120Th"]}
+{"subject": "Protactinium", "answer": "Pa", "status": "rejected_tokenization", "subject_tokens": ["\u0120Prot", "act", "inium"], "answer_tokens": ["\u0120Pa"]}
+{"subject": "Uranium", "answer": "U", "status": "rejected_tokenization", "subject_tokens": ["\u0120Uran", "ium"], "answer_tokens": ["\u0120U"]}
+{"subject": "Neptunium", "answer": "Np", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ne", "pt", "un", "ium"], "answer_tokens": ["\u0120N", "p"]}
+{"subject": "Plutonium", "answer": "Pu", "status": "rejected_tokenization", "subject_tokens": ["\u0120Pl", "ut", "onium"], "answer_tokens": ["\u0120Pu"]}
+{"subject": "Americium", "answer": "Am", "status": "rejected_tokenization", "subject_tokens": ["\u0120Americ", "ium"], "answer_tokens": ["\u0120Am"]}
+{"subject": "Curium", "answer": "Cm", "status": "rejected_tokenization", "subject_tokens": ["\u0120Cur", "ium"], "answer_tokens": ["\u0120C", "m"]}
+{"subject": "Berkelium", "answer": "Bk", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ber", "kel", "ium"], "answer_tokens": ["\u0120B", "k"]}
+{"subject": "Californium", "answer": "Cf", "status": "rejected_tokenization", "subject_tokens": ["\u0120Californ", "ium"], "answer_tokens": ["\u0120Cf"]}
+{"subject": "Einsteinium", "answer": "Es", "status": "rejected_tokenization", "subject_tokens": ["\u0120Einstein", "ium"], "answer_tokens": ["\u0120Es"]}
+{"subject": "Fermium", "answer": "Fm", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ferm", "ium"], "answer_tokens": ["\u0120F", "m"]}
+{"subject": "Mendelevium", "answer": "Md", "status": "rejected_tokenization", "subject_tokens": ["\u0120M", "ende", "lev", "ium"], "answer_tokens": ["\u0120Md"]}
+{"subject": "Nobelium", "answer": "No", "status": "rejected_tokenization", "subject_tokens": ["\u0120Nobel", "ium"], "answer_tokens": ["\u0120No"]}
+{"subject": "Lawrencium", "answer": "Lr", "status": "rejected_tokenization", "subject_tokens": ["\u0120Law", "renc", "ium"], "answer_tokens": ["\u0120L", "r"]}
+{"subject": "Rutherfordium", "answer": "Rf", "status": "rejected_tokenization", "subject_tokens": ["\u0120R", "utherford", "ium"], "answer_tokens": ["\u0120R", "f"]}
+{"subject": "Dubnium", "answer": "Db", "status": "rejected_tokenization", "subject_tokens": ["\u0120Dub", "n", "ium"], "answer_tokens": ["\u0120Db"]}
+{"subject": "Seaborgium", "answer": "Sg", "status": "rejected_tokenization", "subject_tokens": ["\u0120Se", "ab", "org", "ium"], "answer_tokens": ["\u0120S", "g"]}
+{"subject": "Bohrium", "answer": "Bh", "status": "rejected_tokenization", "subject_tokens": ["\u0120Boh", "rium"], "answer_tokens": ["\u0120Bh"]}
+{"subject": "Hassium", "answer": "Hs", "status": "rejected_tokenization", "subject_tokens": ["\u0120Hass", "ium"], "answer_tokens": ["\u0120H", "s"]}
+{"subject": "Meitnerium", "answer": "Mt", "status": "rejected_tokenization", "subject_tokens": ["\u0120Me", "it", "ner", "ium"], "answer_tokens": ["\u0120Mt"]}
+{"subject": "Darmstadtium", "answer": "Ds", "status": "rejected_tokenization", "subject_tokens": ["\u0120D", "arm", "stadt", "ium"], "answer_tokens": ["\u0120D", "s"]}
+{"subject": "Roentgenium", "answer": "Rg", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ro", "ent", "gen", "ium"], "answer_tokens": ["\u0120R", "g"]}
+{"subject": "Copernicium", "answer": "Cn", "status": "rejected_tokenization", "subject_tokens": ["\u0120Cop", "ern", "ic", "ium"], "answer_tokens": ["\u0120C", "n"]}
+{"subject": "Nihonium", "answer": "Nh", "status": "rejected_tokenization", "subject_tokens": ["\u0120N", "ih", "onium"], "answer_tokens": ["\u0120Nh"]}
+{"subject": "Flerovium", "answer": "Fl", "status": "rejected_tokenization", "subject_tokens": ["\u0120F", "ler", "ov", "ium"], "answer_tokens": ["\u0120Fl"]}
+{"subject": "Moscovium", "answer": "Mc", "status": "rejected_tokenization", "subject_tokens": ["\u0120Mos", "cov", "ium"], "answer_tokens": ["\u0120Mc"]}
+{"subject": "Livermorium", "answer": "Lv", "status": "rejected_tokenization", "subject_tokens": ["\u0120Liver", "mor", "ium"], "answer_tokens": ["\u0120Lv"]}
+{"subject": "Tennessine", "answer": "Ts", "status": "rejected_tokenization", "subject_tokens": ["\u0120Ten", "ness", "ine"], "answer_tokens": ["\u0120Ts"]}
+{"subject": "Oganesson", "answer": "Og", "status": "rejected_tokenization", "subject_tokens": ["\u0120O", "gan", "esson"], "answer_tokens": ["\u0120Og"]}

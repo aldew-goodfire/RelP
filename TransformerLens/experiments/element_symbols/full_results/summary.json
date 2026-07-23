@@ -1,0 +1,96 @@
+{
+  "model": "models/Qwen3-4B",
+  "num_pairs": 18,
+  "folds": 5,
+  "top_k_heads_and_mlps": 5,
+  "candidate_selection": "mean absolute RelP on training folds only",
+  "validation": {
+    "all": {
+      "all": {
+        "n": 180,
+        "relp_exact_pearson": 0.4704624116420746,
+        "attribution_exact_pearson": 0.2921251654624939,
+        "relp_mae": 0.11594105511903763,
+        "attribution_mae": 0.12581485509872437,
+        "relp_sign_agreement": 0.9611111111111111,
+        "attribution_sign_agreement": 0.9222222222222223
+      },
+      "head": {
+        "n": 90,
+        "relp_exact_pearson": 0.9151380062103271,
+        "attribution_exact_pearson": 0.9390908479690552,
+        "relp_mae": 0.0357043519616127,
+        "attribution_mae": 0.03537583723664284,
+        "relp_sign_agreement": 0.9777777777777777,
+        "attribution_sign_agreement": 0.9777777777777777
+      },
+      "mlp": {
+        "n": 90,
+        "relp_exact_pearson": 0.43807467818260193,
+        "attribution_exact_pearson": 0.21120738983154297,
+        "relp_mae": 0.19617775082588196,
+        "attribution_mae": 0.2162538766860962,
+        "relp_sign_agreement": 0.9444444444444444,
+        "attribution_sign_agreement": 0.8666666666666667
+      }
+    },
+    "subject": {
+      "all": {
+        "n": 180,
+        "relp_exact_pearson": 0.7106987833976746,
+        "attribution_exact_pearson": 0.231922909617424,
+        "relp_mae": 0.10689012706279755,
+        "attribution_mae": 0.1123943105340004,
+        "relp_sign_agreement": 0.9222222222222223,
+        "attribution_sign_agreement": 0.9055555555555556
+      },
+      "head": {
+        "n": 90,
+        "relp_exact_pearson": 0.8713582754135132,
+        "attribution_exact_pearson": 0.9359356760978699,
+        "relp_mae": 0.00965016707777977,
+        "attribution_mae": 0.007985462434589863,
+        "relp_sign_agreement": 0.9111111111111111,
+        "attribution_sign_agreement": 0.9111111111111111
+      },
+      "mlp": {
+        "n": 90,
+        "relp_exact_pearson": 0.7145406603813171,
+        "attribution_exact_pearson": 0.1382109820842743,
+        "relp_mae": 0.20413008332252502,
+        "attribution_mae": 0.2168031632900238,
+        "relp_sign_agreement": 0.9333333333333333,
+        "attribution_sign_agreement": 0.9
+      }
+    },
+    "output": {
+      "all": {
+        "n": 180,
+        "relp_exact_pearson": 0.9303799867630005,
+        "attribution_exact_pearson": 0.9470824599266052,
+        "relp_mae": 0.03170327469706535,
+        "attribution_mae": 0.032404664903879166,
+        "relp_sign_agreement": 0.9333333333333333,
+        "attribution_sign_agreement": 0.95
+      },
+      "head": {
+        "n": 90,
+        "relp_exact_pearson": 0.9163061380386353,
+        "attribution_exact_pearson": 0.9369212985038757,
+        "relp_mae": 0.03518817573785782,
+        "attribution_mae": 0.03535141050815582,
+        "relp_sign_agreement": 0.9555555555555556,
+        "attribution_sign_agreement": 0.9777777777777777
+      },
+      "mlp": {
+        "n": 90,
+        "relp_exact_pearson": 0.9478636980056763,
+        "attribution_exact_pearson": 0.953921914100647,
+        "relp_mae": 0.028218377381563187,
+        "attribution_mae": 0.029457926750183105,
+        "relp_sign_agreement": 0.9111111111111111,
+        "attribution_sign_agreement": 0.9222222222222223
+      }
+    }
+  }
+}
