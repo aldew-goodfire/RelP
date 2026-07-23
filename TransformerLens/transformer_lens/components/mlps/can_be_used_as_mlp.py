@@ -65,10 +65,11 @@ class CanBeUsedAsMLP(nn.Module):
             ValueError: If the configure activation function is not supported.
         """
 
-        if self.cfg.use_lrp and 'Identity-rule' in self.cfg.LRP_rules:
-            self.act_fn = ModifiedAct(ActivationFunctionFactory.pick_activation_function(self.cfg), transform='identity')
-        else:
-            self.act_fn = ActivationFunctionFactory.pick_activation_function(self.cfg)
+        self.act_fn = ModifiedAct(
+            ActivationFunctionFactory.pick_activation_function(self.cfg),
+            transform="identity",
+            cfg=self.cfg,
+        )
 
         if self.cfg.is_layer_norm_activation():
             self.hook_mid = HookPoint()

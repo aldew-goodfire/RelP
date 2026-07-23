@@ -1,0 +1,81 @@
+country,capital,currency,language
+France,Paris,euro,French
+Germany,Berlin,euro,German
+Italy,Rome,euro,Italian
+Spain,Madrid,euro,Spanish
+Portugal,Lisbon,euro,Portuguese
+Japan,Tokyo,yen,Japanese
+China,Beijing,yuan,Chinese
+South Korea,Seoul,won,Korean
+Russia,Moscow,ruble,Russian
+Poland,Warsaw,zloty,Polish
+Sweden,Stockholm,krona,Swedish
+Norway,Oslo,krone,Norwegian
+Denmark,Copenhagen,krone,Danish
+Iceland,Reykjavik,krona,Icelandic
+Hungary,Budapest,forint,Hungarian
+Romania,Bucharest,leu,Romanian
+Turkey,Ankara,lira,Turkish
+Greece,Athens,euro,Greek
+Netherlands,Amsterdam,euro,Dutch
+Austria,Vienna,euro,German
+Australia,Canberra,dollar,English
+New Zealand,Wellington,dollar,English
+United States,Washington,dollar,English
+United Kingdom,London,pound,English
+Mexico,Mexico City,peso,Spanish
+Brazil,Brasilia,real,Portuguese
+Argentina,Buenos Aires,peso,Spanish
+Chile,Santiago,peso,Spanish
+Colombia,Bogota,peso,Spanish
+Venezuela,Caracas,bolivar,Spanish
+Uruguay,Montevideo,peso,Spanish
+Ecuador,Quito,dollar,Spanish
+Cuba,Havana,peso,Spanish
+Dominican Republic,Santo Domingo,peso,Spanish
+Jamaica,Kingston,dollar,English
+Egypt,Cairo,pound,Arabic
+Saudi Arabia,Riyadh,riyal,Arabic
+United Arab Emirates,Abu Dhabi,dirham,Arabic
+Qatar,Doha,riyal,Arabic
+Oman,Muscat,rial,Arabic
+Jordan,Amman,dinar,Arabic
+Iraq,Baghdad,dinar,Arabic
+Iran,Tehran,rial,Persian
+Bangladesh,Dhaka,taka,Bengali
+Nepal,Kathmandu,rupee,Nepali
+Thailand,Bangkok,baht,Thai
+Vietnam,Hanoi,dong,Vietnamese
+Cambodia,Phnom Penh,riel,Khmer
+Laos,Vientiane,kip,Lao
+Myanmar,Naypyidaw,kyat,Burmese
+Malaysia,Kuala Lumpur,ringgit,Malay
+Mongolia,Ulaanbaatar,tugrik,Mongolian
+Uzbekistan,Tashkent,som,Uzbek
+Tajikistan,Dushanbe,somoni,Tajik
+Turkmenistan,Ashgabat,manat,Turkmen
+Georgia,Tbilisi,lari,Georgian
+Armenia,Yerevan,dram,Armenian
+Azerbaijan,Baku,manat,Azerbaijani
+Ukraine,Kyiv,hryvnia,Ukrainian
+Lithuania,Vilnius,euro,Lithuanian
+Latvia,Riga,euro,Latvian
+Estonia,Tallinn,euro,Estonian
+Czech Republic,Prague,koruna,Czech
+Slovakia,Bratislava,euro,Slovak
+Slovenia,Ljubljana,euro,Slovene
+Croatia,Zagreb,euro,Croatian
+Serbia,Belgrade,dinar,Serbian
+Albania,Tirana,lek,Albanian
+North Macedonia,Skopje,denar,Macedonian
+Tunisia,Tunis,dinar,Arabic
+Nigeria,Abuja,naira,English
+Ghana,Accra,cedi,English
+Senegal,Dakar,franc,French
+Angola,Luanda,kwanza,Portuguese
+Mozambique,Maputo,metical,Portuguese
+Zambia,Lusaka,kwacha,English
+Somalia,Mogadishu,shilling,Somali
+Afghanistan,Kabul,afghani,Pashto
+Lebanon,Beirut,pound,Arabic
+Syria,Damascus,pound,Arabic

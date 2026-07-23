@@ -1,0 +1,31 @@
+{
+  "relation": "chemical element -> symbol",
+  "prompt_template": "The chemical symbol for {element} is",
+  "candidate_origin": "country-capital experiment",
+  "results": [
+    {
+      "candidate": "L24H26",
+      "num_pairs": 18,
+      "mean_output_position_recovery": 0.004878835286945105,
+      "median_output_position_recovery": 0.0035211266949772835,
+      "positive_output_recovery_fraction": 0.7777777910232544,
+      "mean_all_position_recovery": 0.006273902021348476,
+      "mean_output_to_subject_attention": 0.31675440073013306,
+      "mean_output_relp_score": 0.003651860635727644,
+      "relp_rank_of_1152_heads": 70,
+      "output_folds_selected": 0
+    },
+    {
+      "candidate": "L31H3",
+      "num_pairs": 18,
+      "mean_output_position_recovery": 0.04705388844013214,
+      "median_output_position_recovery": 0.027310924604535103,
+      "positive_output_recovery_fraction": 0.8888888955116272,
+      "mean_all_position_recovery": 0.04667990282177925,
+      "mean_output_to_subject_attention": 0.3236149251461029,
+      "mean_output_relp_score": 0.05402639880776405,
+      "relp_rank_of_1152_heads": 8,
+      "output_folds_selected": 0
+    }
+  ]
+}

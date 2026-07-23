@@ -1,0 +1,9 @@
+{
+  "model": "models/Qwen3-4B",
+  "prompt_template": "The capital of {country} is",
+  "source_rows": 180,
+  "single_token_country_and_capital": 43,
+  "correctly_predicted": 43,
+  "matched_pairs": 43,
+  "seed": 0
+}

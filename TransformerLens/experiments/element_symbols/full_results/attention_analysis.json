@@ -1,0 +1,179 @@
+{
+  "num_prompts": 18,
+  "query_position": "final prompt token (' is')",
+  "key_position": "country token",
+  "top_heads": [
+    {
+      "candidate": "L6H16",
+      "layer": 6,
+      "head": 16,
+      "mean_output_to_subject_attention": 0.9539947509765625
+    },
+    {
+      "candidate": "L3H16",
+      "layer": 3,
+      "head": 16,
+      "mean_output_to_subject_attention": 0.9321199059486389
+    },
+    {
+      "candidate": "L0H1",
+      "layer": 0,
+      "head": 1,
+      "mean_output_to_subject_attention": 0.9178127646446228
+    },
+    {
+      "candidate": "L1H4",
+      "layer": 1,
+      "head": 4,
+      "mean_output_to_subject_attention": 0.8919797539710999
+    },
+    {
+      "candidate": "L5H18",
+      "layer": 5,
+      "head": 18,
+      "mean_output_to_subject_attention": 0.8851174116134644
+    },
+    {
+      "candidate": "L6H20",
+      "layer": 6,
+      "head": 20,
+      "mean_output_to_subject_attention": 0.8770738244056702
+    },
+    {
+      "candidate": "L3H3",
+      "layer": 3,
+      "head": 3,
+      "mean_output_to_subject_attention": 0.8393217921257019
+    },
+    {
+      "candidate": "L12H0",
+      "layer": 12,
+      "head": 0,
+      "mean_output_to_subject_attention": 0.8316887021064758
+    },
+    {
+      "candidate": "L29H6",
+      "layer": 29,
+      "head": 6,
+      "mean_output_to_subject_attention": 0.8129432797431946
+    },
+    {
+      "candidate": "L19H10",
+      "layer": 19,
+      "head": 10,
+      "mean_output_to_subject_attention": 0.7905551195144653
+    },
+    {
+      "candidate": "L19H20",
+      "layer": 19,
+      "head": 20,
+      "mean_output_to_subject_attention": 0.7743843793869019
+    },
+    {
+      "candidate": "L26H20",
+      "layer": 26,
+      "head": 20,
+      "mean_output_to_subject_attention": 0.7537761926651001
+    },
+    {
+      "candidate": "L2H19",
+      "layer": 2,
+      "head": 19,
+      "mean_output_to_subject_attention": 0.7468098402023315
+    },
+    {
+      "candidate": "L21H3",
+      "layer": 21,
+      "head": 3,
+      "mean_output_to_subject_attention": 0.7088949084281921
+    },
+    {
+      "candidate": "L14H10",
+      "layer": 14,
+      "head": 10,
+      "mean_output_to_subject_attention": 0.705949604511261
+    },
+    {
+      "candidate": "L12H4",
+      "layer": 12,
+      "head": 4,
+      "mean_output_to_subject_attention": 0.6973503232002258
+    },
+    {
+      "candidate": "L14H11",
+      "layer": 14,
+      "head": 11,
+      "mean_output_to_subject_attention": 0.6596602201461792
+    },
+    {
+      "candidate": "L23H30",
+      "layer": 23,
+      "head": 30,
+      "mean_output_to_subject_attention": 0.6589717268943787
+    },
+    {
+      "candidate": "L7H31",
+      "layer": 7,
+      "head": 31,
+      "mean_output_to_subject_attention": 0.6394460797309875
+    },
+    {
+      "candidate": "L6H24",
+      "layer": 6,
+      "head": 24,
+      "mean_output_to_subject_attention": 0.6369022727012634
+    }
+  ],
+  "selected_candidate_heads": [
+    {
+      "candidate": "L29H6",
+      "mean_output_to_subject_attention": 0.8129432797431946,
+      "rank_of_1152_heads": 9
+    },
+    {
+      "candidate": "L26H20",
+      "mean_output_to_subject_attention": 0.7537761926651001,
+      "rank_of_1152_heads": 12
+    },
+    {
+      "candidate": "L23H10",
+      "mean_output_to_subject_attention": 0.6195061206817627,
+      "rank_of_1152_heads": 21
+    },
+    {
+      "candidate": "L33H21",
+      "mean_output_to_subject_attention": 0.49387550354003906,
+      "rank_of_1152_heads": 27
+    },
+    {
+      "candidate": "L32H8",
+      "mean_output_to_subject_attention": 0.3842273950576782,
+      "rank_of_1152_heads": 44
+    },
+    {
+      "candidate": "L23H6",
+      "mean_output_to_subject_attention": 0.32548263669013977,
+      "rank_of_1152_heads": 54
+    },
+    {
+      "candidate": "L24H0",
+      "mean_output_to_subject_attention": 0.07080520689487457,
+      "rank_of_1152_heads": 334
+    },
+    {
+      "candidate": "L35H25",
+      "mean_output_to_subject_attention": 0.05042646825313568,
+      "rank_of_1152_heads": 424
+    },
+    {
+      "candidate": "L0H22",
+      "mean_output_to_subject_attention": 0.024410774931311607,
+      "rank_of_1152_heads": 624
+    },
+    {
+      "candidate": "L24H2",
+      "mean_output_to_subject_attention": 0.013522622175514698,
+      "rank_of_1152_heads": 770
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "model": "models/Qwen3-4B",
+  "templates": {
+    "lookup": "{country} \u2014 {relation}:",
+    "fact": "Fact: {country} \u2014 {relation}:"
+  },
+  "relations": [
+    "capital",
+    "currency",
+    "language"
+  ],
+  "source_countries": 80,
+  "retained_records": 123,
+  "eligible_countries_correct_on_all_six_prompts": 4,
+  "eligible_countries": [
+    "China",
+    "France",
+    "Italy",
+    "Spain"
+  ],
+  "factorial_examples": 305,
+  "examples_by_template_and_intervention": {
+    "lookup/subject": 31,
+    "lookup/relation": 26,
+    "lookup/combined": 26,
+    "fact/subject": 92,
+    "fact/relation": 65,
+    "fact/combined": 65
+  }
+}

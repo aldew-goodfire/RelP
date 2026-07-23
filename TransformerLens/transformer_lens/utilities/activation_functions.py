@@ -34,7 +34,8 @@ class ModifiedAct(nn.Module):
     def __init__(
             self,
             act: Any,
-            transform: Any
+            transform: Any,
+            cfg: Any = None,
     ):
         """
        A wrapper to make activation layers such as torch.nn.SiLU or torch.nn.GELU explainable.
@@ -46,6 +47,7 @@ class ModifiedAct(nn.Module):
         self.modified_act = nn.Identity()
         self.act = act
         self.transform = transform
+        self.cfg = cfg
 
     def forward(
             self,
@@ -53,6 +55,14 @@ class ModifiedAct(nn.Module):
     ):
         z = self.act(x)
 
+        if (
+            self.cfg is not None
+            and (
+                not self.cfg.use_lrp
+                or "Identity-rule" not in self.cfg.LRP_rules
+            )
+        ):
+            return z
         if self.transform is None or isinstance(self.act, nn.ReLU):
             return z
         elif self.transform == 'identity':

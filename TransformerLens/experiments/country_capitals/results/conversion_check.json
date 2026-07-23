@@ -1,0 +1,11 @@
+{
+  "model": "models/Qwen3-4B",
+  "prompt": "The capital of France is",
+  "hf_top_token_id": 12095,
+  "tl_top_token_id": 12095,
+  "hf_top_token": " Paris",
+  "tl_top_token": " Paris",
+  "max_absolute_logit_difference": 0.3125,
+  "mean_absolute_logit_difference": 0.02789013274013996,
+  "final_token_cosine_similarity": 0.9999178051948547
+}

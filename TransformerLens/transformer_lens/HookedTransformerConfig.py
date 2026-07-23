@@ -54,6 +54,8 @@ class HookedTransformerConfig:
             attention head separately, with a hook. Defaults to false to save memory
         use_attn_scale (bool): whether to scale the attention weights by
             1/sqrt(d_head)
+        use_qk_norm (bool): whether to apply RMSNorm to each query and key head
+            before rotary embeddings and attention scores. Used by Qwen3.
         ungroup_grouped_query_attention (bool): whether to ungroup key and value heads, for models that use
             grouped query attention.
         attn_scale (float): The amount to divide attention scores by (if applicable). Defaults to
@@ -209,6 +211,7 @@ class HookedTransformerConfig:
     use_attn_result: bool = False
     use_attn_scale: bool = True
     attn_scale: float = -1.0
+    use_qk_norm: bool = False
     use_split_qkv_input: bool = False
     use_hook_mlp_in: bool = False
     use_attn_in: bool = False
